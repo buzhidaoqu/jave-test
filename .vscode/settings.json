@@ -1,0 +1,23 @@
+{
+    "java.project.sourcePaths": ["src"],
+    "java.project.outputPath": "bin",
+    "java.project.referencedLibraries": [
+        "lib/**/*.jar"
+    ],
+    "java.jdt.ls.java.home": "/usr/local/Cellar/openjdk/23.0.2/libexec/openjdk.jdk/Contents/Home",
+    "java.configuration.updateBuildConfiguration": "automatic",
+    "java.autobuild.enabled": true,
+    "java.compile.nullAnalysis.mode": "automatic",
+    "java.debug.settings.onBuildFailureProcess": "automatic",
+    "java.semanticHighlighting.enabled": true,
+    "java.sources.organizeImports.starThreshold": 99,
+    "java.sources.organizeImports.staticStarThreshold": 99,
+    "java.jdt.ls.vmargs": "-noverify -Xmx1G -XX:+UseG1GC -XX:+UseStringDeduplication",
+    "java.configuration.runtimes": [
+        {
+            "name": "JavaSE-23",
+            "path": "/usr/local/Cellar/openjdk/23.0.2/libexec/openjdk.jdk/Contents/Home",
+            "default": true
+        }
+    ]
+}
