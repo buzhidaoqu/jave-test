@@ -1,0 +1,42 @@
+{
+    // 使用 IntelliSense 了解相关属性。 
+    // 悬停以查看现有属性的描述。
+    // 欲了解更多信息，请访问: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "OperatorExercise",
+            "request": "launch",
+            "mainClass": "com.plj.Operator.OperatorExercise",
+            "projectName": "test_14c306ed"
+        },
+        {
+            "type": "java",
+            "name": "OperatorDemo1",
+            "request": "launch",
+            "mainClass": "com.plj.Operator.OperatorDemo1",
+            "projectName": "test_14c306ed"
+        },
+        {
+            "type": "java",
+            "name": "ScannerDemo1",
+            "request": "launch",
+            "mainClass": "com.plj.scanners.ScannerDemo1",
+            "projectName": "test_14c306ed"
+        },
+        {
+            "type": "java",
+            "name": "HelloWorld",
+            "request": "launch",
+            "mainClass": "com.plj.test.HelloWorld",
+            "projectName": "test_14c306ed"
+        },
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        }
+    ]
+}
