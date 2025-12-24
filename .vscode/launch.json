@@ -6,6 +6,34 @@
     "configurations": [
         {
             "type": "java",
+            "name": "IfDemo",
+            "request": "launch",
+            "mainClass": "com.plj.judge.IfDemo",
+            "projectName": "test_14c306ed"
+        },
+        {
+            "type": "java",
+            "name": "OperatorDemo7",
+            "request": "launch",
+            "mainClass": "com.plj.Operator.OperatorDemo7",
+            "projectName": "test_14c306ed"
+        },
+        {
+            "type": "java",
+            "name": "Demo3",
+            "request": "launch",
+            "mainClass": "com.plj.Operator.Demo3",
+            "projectName": "test_14c306ed"
+        },
+        {
+            "type": "java",
+            "name": "Demo4",
+            "request": "launch",
+            "mainClass": "com.plj.Operator.Demo4",
+            "projectName": "test_14c306ed"
+        },
+        {
+            "type": "java",
             "name": "OperatorExercise",
             "request": "launch",
             "mainClass": "com.plj.Operator.OperatorExercise",
