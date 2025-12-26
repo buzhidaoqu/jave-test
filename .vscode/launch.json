@@ -6,6 +6,34 @@
     "configurations": [
         {
             "type": "java",
+            "name": "WhileDemo",
+            "request": "launch",
+            "mainClass": "com.plj.judge.WhileDemo",
+            "projectName": "test_14c306ed"
+        },
+        {
+            "type": "java",
+            "name": "ForDemo",
+            "request": "launch",
+            "mainClass": "com.plj.judge.ForDemo",
+            "projectName": "test_14c306ed"
+        },
+        {
+            "type": "java",
+            "name": "App",
+            "request": "launch",
+            "mainClass": "App",
+            "projectName": "test_14c306ed"
+        },
+        {
+            "type": "java",
+            "name": "SwitchDemo",
+            "request": "launch",
+            "mainClass": "com.plj.judge.SwitchDemo",
+            "projectName": "test_14c306ed"
+        },
+        {
+            "type": "java",
             "name": "IfDemo",
             "request": "launch",
             "mainClass": "com.plj.judge.IfDemo",
