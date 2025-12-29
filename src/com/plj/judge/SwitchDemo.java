@@ -115,19 +115,5 @@ public class SwitchDemo {
         };
         System.out.println(result);
 
-//        写个猜数字游戏，给一个随机整数，然后用户输入数值，比较回复大了、小了，直到用户猜出来为止
-        int number = (int)(Math.random() * 100 + 1);
-        while (true) {
-            System.out.println("请输入数字：");
-            int input = scanner.nextInt();
-            if (input > number) {
-                System.out.println("大了");
-            } else if (input < number) {
-                System.out.println("小了");
-            } else {
-                System.out.println("猜对了");
-                break;
-            }
-        }
     }
 }

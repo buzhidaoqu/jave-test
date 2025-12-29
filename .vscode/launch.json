@@ -6,6 +6,27 @@
     "configurations": [
         {
             "type": "java",
+            "name": "ArrayDemo",
+            "request": "launch",
+            "mainClass": "com.plj.Array.ArrayDemo",
+            "projectName": "test_14c306ed"
+        },
+        {
+            "type": "java",
+            "name": "Looploop",
+            "request": "launch",
+            "mainClass": "com.plj.judge.Looploop",
+            "projectName": "test_14c306ed"
+        },
+        {
+            "type": "java",
+            "name": "BreakDemo",
+            "request": "launch",
+            "mainClass": "com.plj.judge.BreakDemo",
+            "projectName": "test_14c306ed"
+        },
+        {
+            "type": "java",
             "name": "WhileDemo",
             "request": "launch",
             "mainClass": "com.plj.judge.WhileDemo",
