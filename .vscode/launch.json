@@ -6,6 +6,27 @@
     "configurations": [
         {
             "type": "java",
+            "name": "MethodDemo2",
+            "request": "launch",
+            "mainClass": "com.plj.Method.MethodDemo2",
+            "projectName": "test_14c306ed"
+        },
+        {
+            "type": "java",
+            "name": "MethodDemo1",
+            "request": "launch",
+            "mainClass": "com.plj.Method.MethodDemo1",
+            "projectName": "test_14c306ed"
+        },
+        {
+            "type": "java",
+            "name": "ArrayDemo1",
+            "request": "launch",
+            "mainClass": "com.plj.Array.ArrayDemo1",
+            "projectName": "test_14c306ed"
+        },
+        {
+            "type": "java",
             "name": "ArrayDemo",
             "request": "launch",
             "mainClass": "com.plj.Array.ArrayDemo",
