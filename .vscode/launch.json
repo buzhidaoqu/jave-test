@@ -6,6 +6,27 @@
     "configurations": [
         {
             "type": "java",
+            "name": "Test",
+            "request": "launch",
+            "mainClass": "com.plj.Opp.opptest2.Test",
+            "projectName": "test_14c306ed"
+        },
+        {
+            "type": "java",
+            "name": "Test",
+            "request": "launch",
+            "mainClass": "com.plj.Opp.opptest1.Test",
+            "projectName": "test_14c306ed"
+        },
+        {
+            "type": "java",
+            "name": "Test1",
+            "request": "launch",
+            "mainClass": "com.plj.Compute.Test1",
+            "projectName": "test_14c306ed"
+        },
+        {
+            "type": "java",
             "name": "MethodDemo2",
             "request": "launch",
             "mainClass": "com.plj.Method.MethodDemo2",
