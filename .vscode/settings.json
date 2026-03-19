@@ -19,5 +19,10 @@
             "path": "/usr/local/Cellar/openjdk/23.0.2/libexec/openjdk.jdk/Contents/Home",
             "default": true
         }
-    ]
+    ],
+    "[java]": {
+        "editor.defaultFormatter": "redhat.java",
+        "editor.formatOnSave": true,
+        "editor.formatOnType": false
+    }
 }

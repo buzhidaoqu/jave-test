@@ -9,7 +9,6 @@ public class MethodDemo {
          * - 多个方法具有相同的方法名**
          * - 多个方法的参数不相同，类型不同或者数量不同**
          */
-
     }
 
     public static void fn(int a) {

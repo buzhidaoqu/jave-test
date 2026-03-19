@@ -16,7 +16,7 @@ public class Dog {
         if (age >= 0 && age <= 15) {
             this.age = age;
         } else {
-            System.out.println("年龄不合法");
+            System.out.println("年龄不合法1");
         }
     }
 
