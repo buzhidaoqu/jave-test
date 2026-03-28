@@ -14,5 +14,6 @@ public class Test {
         dog.name = "小白";
         dog.setAge(2);
         dog.eatBone();
+
     }
 }

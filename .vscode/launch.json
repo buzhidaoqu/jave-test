@@ -6,6 +6,48 @@
   "configurations": [
     {
         "type": "java",
+        "name": "RegDemo02",
+        "request": "launch",
+        "mainClass": "com.plj.Reg.RegDemo02",
+        "projectName": "test_14c306ed"
+    },
+    {
+        "type": "java",
+        "name": "RegDemo01",
+        "request": "launch",
+        "mainClass": "com.plj.Reg.RegDemo01",
+        "projectName": "test_14c306ed"
+    },
+    {
+        "type": "java",
+        "name": "RunoobTest02",
+        "request": "launch",
+        "mainClass": "com.plj.Date.RunoobTest02",
+        "projectName": "test_14c306ed"
+    },
+    {
+        "type": "java",
+        "name": "RunoobTest01",
+        "request": "launch",
+        "mainClass": "com.plj.Date.RunoobTest01",
+        "projectName": "test_14c306ed"
+    },
+    {
+        "type": "java",
+        "name": "ArrayDemo3",
+        "request": "launch",
+        "mainClass": "com.plj.Array.ArrayDemo3",
+        "projectName": "test_14c306ed"
+    },
+    {
+        "type": "java",
+        "name": "RunoobTest",
+        "request": "launch",
+        "mainClass": "com.plj.StringBuffer.RunoobTest",
+        "projectName": "test_14c306ed"
+    },
+    {
+        "type": "java",
         "name": "Test",
         "request": "launch",
         "mainClass": "com.example.noembellish.Test",
