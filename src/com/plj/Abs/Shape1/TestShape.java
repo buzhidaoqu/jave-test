@@ -10,4 +10,5 @@ public class TestShape {
         circle.setColor("红色");
         circle.draw(); // 输出：画一个红色的圆形
     }
+    
 }
