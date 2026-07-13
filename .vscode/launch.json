@@ -6,6 +6,20 @@
   "configurations": [
     {
         "type": "java",
+        "name": "EmployeeTest",
+        "request": "launch",
+        "mainClass": "com.example.pubby.EmployeeTest",
+        "projectName": "test_14c306ed"
+    },
+    {
+        "type": "java",
+        "name": "Pubby",
+        "request": "launch",
+        "mainClass": "com.example.pubby.Pubby",
+        "projectName": "test_14c306ed"
+    },
+    {
+        "type": "java",
         "name": "Test3",
         "request": "launch",
         "mainClass": "com.plj.Stream.Test3",
