@@ -6,6 +6,62 @@
   "configurations": [
     {
         "type": "java",
+        "name": "Test3",
+        "request": "launch",
+        "mainClass": "com.plj.Stream.Test3",
+        "projectName": "test_14c306ed"
+    },
+    {
+        "type": "java",
+        "name": "Test1",
+        "request": "launch",
+        "mainClass": "com.plj.Stream.Test1",
+        "projectName": "test_14c306ed"
+    },
+    {
+        "type": "java",
+        "name": "Test3",
+        "request": "launch",
+        "mainClass": "com.plj.IO.Test3",
+        "projectName": "test_14c306ed"
+    },
+    {
+        "type": "java",
+        "name": "Test2",
+        "request": "launch",
+        "mainClass": "com.plj.IO.Test2",
+        "projectName": "test_14c306ed"
+    },
+    {
+        "type": "java",
+        "name": "Test1",
+        "request": "launch",
+        "mainClass": "com.plj.IO.Test1",
+        "projectName": "test_14c306ed"
+    },
+    {
+        "type": "java",
+        "name": "FileTest2",
+        "request": "launch",
+        "mainClass": "com.plj.Files.FileTest2",
+        "projectName": "test_14c306ed"
+    },
+    {
+        "type": "java",
+        "name": "FileTest",
+        "request": "launch",
+        "mainClass": "com.plj.Files.FileTest",
+        "projectName": "test_14c306ed"
+    },
+    {
+        "type": "java",
+        "name": "StringDemo01",
+        "request": "launch",
+        "mainClass": "com.plj.String.StringDemo01",
+        "projectName": "test_14c306ed"
+    },
+    {
+        "type": "java",
         "name": "RegDemo02",
         "request": "launch",
         "mainClass": "com.plj.Reg.RegDemo02",
