@@ -6,6 +6,34 @@
   "configurations": [
     {
         "type": "java",
+        "name": "InstanceCounter",
+        "request": "launch",
+        "mainClass": "com.example.pubby.InstanceCounter",
+        "projectName": "test_14c306ed"
+    },
+    {
+        "type": "java",
+        "name": "MyOtherClass",
+        "request": "launch",
+        "mainClass": "com.example.pubby.MyOtherClass",
+        "projectName": "test_14c306ed"
+    },
+    {
+        "type": "java",
+        "name": "RunoobTest",
+        "request": "launch",
+        "mainClass": "com.example.pubby.RunoobTest",
+        "projectName": "test_14c306ed"
+    },
+    {
+        "type": "java",
+        "name": "PrimitiveTypeTest",
+        "request": "launch",
+        "mainClass": "com.example.pubby.PrimitiveTypeTest",
+        "projectName": "test_14c306ed"
+    },
+    {
+        "type": "java",
         "name": "EmployeeTest",
         "request": "launch",
         "mainClass": "com.example.pubby.EmployeeTest",
