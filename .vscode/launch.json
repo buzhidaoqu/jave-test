@@ -6,6 +6,13 @@
   "configurations": [
     {
         "type": "java",
+        "name": "selfAddMinus",
+        "request": "launch",
+        "mainClass": "com.example.Minus.selfAddMinus",
+        "projectName": "test_14c306ed"
+    },
+    {
+        "type": "java",
         "name": "InstanceCounter",
         "request": "launch",
         "mainClass": "com.example.pubby.InstanceCounter",

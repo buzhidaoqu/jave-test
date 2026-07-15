@@ -1,7 +1,5 @@
 package com.example.pubby;
 
-import java.io.*;
-
 public class Employee {
     private String name;
     private int age;
