@@ -11,8 +11,8 @@ class MyChildClass extends MyClass {
         return this.format2;
     }
 
-    @Override
-    void abstractMethod() {
-        System.out.println("MyChildClass abstractMethod implemented");
-    }
+    // @Override
+    // void abstractMethod() {
+    // System.out.println("MyChildClass abstractMethod implemented");
+    // }
 }

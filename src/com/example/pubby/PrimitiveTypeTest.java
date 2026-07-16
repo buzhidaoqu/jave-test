@@ -10,13 +10,13 @@ public class PrimitiveTypeTest {
     static String d = "\u0001";
 
     public static void main(String[] args) {
-        // prints();
+        prints();
         // Test.defaultPrint();
-        System.out.println("a=" + a);
-        System.out.println("b=" + b);
-        System.out.println("c=" + c);
-        System.out.println("d=" + d);
-        printLine();
+        // System.out.println("a=" + a);
+        // System.out.println("b=" + b);
+        // System.out.println("c=" + c);
+        // System.out.println("d=" + d);
+        // printLine();
     }
 
     public static void prints() {

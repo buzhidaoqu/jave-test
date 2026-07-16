@@ -6,6 +6,27 @@
   "configurations": [
     {
         "type": "java",
+        "name": "RunoobDateTest",
+        "request": "launch",
+        "mainClass": "com.example.pubby.RunoobDateTest",
+        "projectName": "test_14c306ed"
+    },
+    {
+        "type": "java",
+        "name": "TestArray",
+        "request": "launch",
+        "mainClass": "com.example.pubby.TestArray",
+        "projectName": "test_14c306ed"
+    },
+    {
+        "type": "java",
+        "name": "NumberText",
+        "request": "launch",
+        "mainClass": "com.example.pubby.NumberText",
+        "projectName": "test_14c306ed"
+    },
+    {
+        "type": "java",
         "name": "selfAddMinus",
         "request": "launch",
         "mainClass": "com.example.Minus.selfAddMinus",

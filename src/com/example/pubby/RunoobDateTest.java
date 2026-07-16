@@ -1,0 +1,129 @@
+package com.example.pubby;
+
+import java.text.SimpleDateFormat;
+import java.time.*;
+import java.util.Date;
+import java.util.Locale;
+
+public class RunoobDateTest {
+    public static void main(String[] args) {
+        RunoobDateTest test = new RunoobDateTest();
+        // test.test1();
+        // test.test2();
+        // test.test3();
+        // test.test4();
+        // test.test5();
+        // test.test6();
+        // test.test7();
+        test.test8();
+    }
+
+    public void test1() {
+        // 获取当前日期
+        LocalDate today = LocalDate.now();
+        System.out.println("当前日期: " + today);
+
+        // 创建特定日期
+        LocalDate nationalDay = LocalDate.of(2025, 10, 1);
+        System.out.println("国庆节: " + nationalDay);
+
+        // 日期加减
+        LocalDate tomorrow = today.plusDays(1);
+        LocalDate nextMonth = today.plusMonths(1);
+        LocalDate lastYear = today.minusYears(1);
+
+        System.out.println("明天: " + tomorrow);
+        System.out.println("下个月: " + nextMonth);
+        System.out.println("去年今天: " + lastYear);
+
+    }
+
+    public void test2() {
+        // 获取当前时间
+        LocalTime currentTime = LocalTime.now();
+        System.out.println("当前时间: " + currentTime);
+        LocalTime time = LocalTime.of(14, 30, 45); // 14:30:45
+        int hour = time.getHour(); // 14
+        int minute = time.getMinute(); // 30
+        int second = time.getSecond(); // 45
+        System.out.println("小时: " + hour + " 分钟: " + minute + " 秒: " + second);
+    }
+
+    // LocalDateTime (日期时间)
+    public void test3() {
+
+        LocalDateTime now = LocalDateTime.now();
+        System.out.println("当前日期时间: " + now);
+    }
+
+    // ZonedDateTime (带时区日期时间)
+    public void test4() {
+        ZonedDateTime zdt = ZonedDateTime.now();
+        ZonedDateTime nyTime = zdt.withZoneSameInstant(ZoneId.of("America/New_York"));
+        ZoneId zone = zdt.getZone(); // 获取时区
+        System.out.println("当前时间: " + zdt);
+        System.out.println("纽约时间: " + nyTime);
+        System.out.println("时区: " + zone);
+    }
+
+    // Instant (时间戳)
+    public void test5() {
+        Instant now = Instant.now();
+        Instant later = now.plusSeconds(60); // 60秒后
+        System.out.println("60秒后的时间戳: " + later);
+        long epochMilli = now.toEpochMilli(); // 获取毫秒时间戳
+        System.out.println("当前时间戳: " + epochMilli);
+    }
+
+    // Date 方法
+    public void test6() {
+        // after(指定日期 DATE) 方法 在指定日期之后返回true before() 方法 在指定日期之前返回true
+        Date date = new Date();
+        Date later = new Date();
+        later.setTime(date.getTime() - 60000); // 60秒前
+        System.out.println("date是否在later之后: " + date.after(later));
+
+        // clone() 方法
+        Date cloneDate = (Date) date.clone();
+        System.out.println("cloneDate: " + cloneDate);
+
+        // setTime(毫秒时间戳) 方法 设置日期时间
+
+        date.setTime(1694502400000L); // 2023-10-10 00:00:00
+        System.out.println("date: " + date);
+
+        // toString() 方法 返回日期时间字符串
+        System.out.println("date: " + date.toString());
+    }
+
+    // SimpleDateFormat 格式化日期
+    public void test7() {
+        Date date = new Date();
+        SimpleDateFormat sdf = new SimpleDateFormat("yyyy-MM-dd HH:mm:ss");
+        String formattedDate = sdf.format(date);
+        System.out.println("格式化后的日期: " + formattedDate);
+    }
+
+    // 转换符
+    public void test8() {
+        // 使用printf格式化日期
+        Date date = new Date();
+        System.out.printf("当前日期: %tF %tT%n", date, date);
+
+        System.out.printf("当前日期: %1$s %1$tF %1$tT%n", date);
+
+        String formattedDate = String.format(Locale.US, "%1$tF %1$tT%n", date);
+        System.out.println("格式化后的日期: " + formattedDate);
+    }
+
+    // Java 休眠(sleep)
+    public void test9() {
+        try {
+            System.out.println(new Date() + "\n");
+            Thread.sleep(1000 * 3); // 休眠3秒
+            System.out.println(new Date() + "\n");
+        } catch (Exception e) {
+            System.out.println("Got an exception!");
+        }
+    }
+}
