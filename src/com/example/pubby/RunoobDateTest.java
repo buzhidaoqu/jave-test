@@ -2,6 +2,8 @@ package com.example.pubby;
 
 import java.text.SimpleDateFormat;
 import java.time.*;
+import java.time.format.DateTimeFormatter;
+import java.util.Calendar;
 import java.util.Date;
 import java.util.Locale;
 
@@ -15,7 +17,10 @@ public class RunoobDateTest {
         // test.test5();
         // test.test6();
         // test.test7();
-        test.test8();
+        // test.test8();
+        // test.test9();
+        // test.test10();
+        test.test11();
     }
 
     public void test1() {
@@ -54,6 +59,15 @@ public class RunoobDateTest {
 
         LocalDateTime now = LocalDateTime.now();
         System.out.println("当前日期时间: " + now);
+        LocalDateTime dateTime1 = LocalDateTime.of(2023, 5, 15, 14, 30);
+        LocalDateTime dateTime2 = LocalDateTime.of(2023, 5, 16, 14, 30);
+
+        boolean isBefore = dateTime1.isBefore(dateTime2); // true
+        boolean isAfter = dateTime1.isAfter(dateTime2); // false
+        boolean isEqual = dateTime1.isEqual(dateTime2); // false
+        System.out.println("isBefore: " + isBefore);
+        System.out.println("isAfter: " + isAfter);
+        System.out.println("isEqual: " + isEqual);
     }
 
     // ZonedDateTime (带时区日期时间)
@@ -125,5 +139,24 @@ public class RunoobDateTest {
         } catch (Exception e) {
             System.out.println("Got an exception!");
         }
+    }
+
+    // Calendar 类 日期时间类的抽象类，提供了日期时间的表示和操作方法
+    public void test10() {
+        Calendar c1 = Calendar.getInstance();
+        c1.set(2009, 6, 12);
+        int hour = c1.get(Calendar.HOUR_OF_DAY);
+        int minute = c1.get(Calendar.MINUTE);
+        int second = c1.get(Calendar.SECOND);
+        System.out.println("当前日期: " + c1.get(Calendar.YEAR));
+        System.out.println("当前时间: " + hour + ":" + minute + ":" + second);
+    }
+
+    // DateTimeFormatter 格式化日期时间
+    public void test11() {
+        LocalDateTime now = LocalDateTime.now();
+        DateTimeFormatter formatter = DateTimeFormatter.ofPattern("yyyy-MM-dd HH:mm:ss");
+        String formattedDate = now.format(formatter);
+        System.out.println("格式化后的日期时间: " + formattedDate);
     }
 }
