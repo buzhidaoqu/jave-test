@@ -6,6 +6,41 @@
   "configurations": [
     {
         "type": "java",
+        "name": "StreamFileIO",
+        "request": "launch",
+        "mainClass": "com.example.pubby.StreamFileIO",
+        "projectName": "test_14c306ed"
+    },
+    {
+        "type": "java",
+        "name": "ConstructorTest",
+        "request": "launch",
+        "mainClass": "com.example.pubby.ConstructorTest",
+        "projectName": "test_14c306ed"
+    },
+    {
+        "type": "java",
+        "name": "CleanerExample$Resource",
+        "request": "launch",
+        "mainClass": "com.example.pubby.CleanerExample$Resource",
+        "projectName": "test_14c306ed"
+    },
+    {
+        "type": "java",
+        "name": "TestMethod",
+        "request": "launch",
+        "mainClass": "com.example.pubby.TestMethod",
+        "projectName": "test_14c306ed"
+    },
+    {
+        "type": "java",
+        "name": "RegexExample1",
+        "request": "launch",
+        "mainClass": "com.example.pubby.RegexExample1",
+        "projectName": "test_14c306ed"
+    },
+    {
+        "type": "java",
         "name": "RunoobDateTest",
         "request": "launch",
         "mainClass": "com.example.pubby.RunoobDateTest",

@@ -12,7 +12,7 @@ public class RunoobDateTest {
         RunoobDateTest test = new RunoobDateTest();
         // test.test1();
         // test.test2();
-        // test.test3();
+        test.test3();
         // test.test4();
         // test.test5();
         // test.test6();
@@ -20,7 +20,7 @@ public class RunoobDateTest {
         // test.test8();
         // test.test9();
         // test.test10();
-        test.test11();
+        // test.test11();
     }
 
     public void test1() {
@@ -41,6 +41,9 @@ public class RunoobDateTest {
         System.out.println("下个月: " + nextMonth);
         System.out.println("去年今天: " + lastYear);
 
+        LocalDate parsedDate = LocalDate.parse("2023-05-15");
+        System.out.println("解析后的日期: " + parsedDate);
+
     }
 
     public void test2() {
@@ -57,8 +60,8 @@ public class RunoobDateTest {
     // LocalDateTime (日期时间)
     public void test3() {
 
-        LocalDateTime now = LocalDateTime.now();
-        System.out.println("当前日期时间: " + now);
+        LocalDateTime localDate = LocalDateTime.now();
+        System.out.println("当前日期时间: " + localDate);
         LocalDateTime dateTime1 = LocalDateTime.of(2023, 5, 15, 14, 30);
         LocalDateTime dateTime2 = LocalDateTime.of(2023, 5, 16, 14, 30);
 
@@ -68,6 +71,14 @@ public class RunoobDateTest {
         System.out.println("isBefore: " + isBefore);
         System.out.println("isAfter: " + isAfter);
         System.out.println("isEqual: " + isEqual);
+
+        // 需要时区信息
+        ZoneId zone = ZoneId.systemDefault();
+        ZonedDateTime zdt = localDate.atZone(zone);
+        Instant instant = zdt.toInstant();
+        long epochMilli = instant.toEpochMilli(); // 获取毫秒时间戳
+        System.out.println("时间戳: " + epochMilli);
+
     }
 
     // ZonedDateTime (带时区日期时间)

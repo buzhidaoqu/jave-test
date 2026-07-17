@@ -7,9 +7,9 @@ import java.text.NumberFormat;
 import java.util.Arrays;
 import java.util.Date;
 
-public class NumberText {
+public class NumberStringText {
     public static void main(String[] args) {
-        NumberText numberText = new NumberText();
+        NumberStringText numberText = new NumberStringText();
         // numberText.test1();
         // numberText.test2();
         // numberText.test3();
