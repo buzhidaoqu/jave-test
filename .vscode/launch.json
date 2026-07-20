@@ -6,6 +6,27 @@
   "configurations": [
     {
         "type": "java",
+        "name": "WaitNotifyExample",
+        "request": "launch",
+        "mainClass": "com.example.pubby.WaitNotifyExample",
+        "projectName": "test_14c306ed"
+    },
+    {
+        "type": "java",
+        "name": "ExceptionTest",
+        "request": "launch",
+        "mainClass": "com.example.pubby.ExceptionTest",
+        "projectName": "test_14c306ed"
+    },
+    {
+        "type": "java",
+        "name": "ScannerTest",
+        "request": "launch",
+        "mainClass": "com.example.pubby.ScannerTest",
+        "projectName": "test_14c306ed"
+    },
+    {
+        "type": "java",
         "name": "StreamFileIO",
         "request": "launch",
         "mainClass": "com.example.pubby.StreamFileIO",

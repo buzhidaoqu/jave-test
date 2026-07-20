@@ -4,6 +4,8 @@ import java.io.BufferedReader;
 import java.io.File;
 import java.io.FileInputStream;
 import java.io.FileOutputStream;
+import java.io.FileReader;
+import java.io.FileWriter;
 import java.io.IOException;
 import java.io.InputStreamReader;
 import java.io.OutputStream;
@@ -14,14 +16,15 @@ public class StreamFileIO {
     public static void main(String[] args) {
         try {
             StreamFileIO sfi = new StreamFileIO();
-            // sfi.test1();
+            sfi.test1();
             // sfi.test2();
             // sfi.test3();
             // sfi.test4();
             // sfi.test5();
             // sfi.test6();
             // sfi.test7("bin");
-            sfi.test8();
+            // sfi.test8();
+            // sfi.test9("src/static/files/readDemo.txt", "src/static/files/writeDemo.txt");
         } catch (Exception e) {
             // 顶层统一处理异常
         }
@@ -74,6 +77,7 @@ public class StreamFileIO {
         System.out.println("文件复制完成，总字节数: " + totalBytes);
     }
 
+    // 字符流写入utf-8文件，追加内容
     public void test5() {
 
         try {
@@ -124,8 +128,24 @@ public class StreamFileIO {
         File file = new File(filePath);
         File[] files = file.listFiles();
         for (int i = 0; i < files.length; i++) {
-            System.out.println(files[i].getName());
-            System.out.println(files[i].getPath());
+            // System.out.println(files[i].getName());
+            // System.out.println(files[i].getPath());
+            System.out.println(files[i].getParent());
         }
+    }
+
+    // 字符流读取写入文件
+    public void test9(String filePath, String targetPath) throws IOException {
+        FileReader fr = new FileReader(filePath);
+        FileWriter fw = new FileWriter(targetPath);
+        char[] buffer = new char[1024];
+        int len;
+        while ((len = fr.read(buffer)) != -1) {
+            fw.write(buffer, 0, len);
+        }
+        String content = "\nhello world ";
+        fw.write(content);
+        fr.close();
+        fw.close();
     }
 }
