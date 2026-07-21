@@ -6,6 +6,48 @@
   "configurations": [
     {
         "type": "java",
+        "name": "MyClass",
+        "request": "launch",
+        "mainClass": "com.example.classdemo.enumDemo.MyClass",
+        "projectName": "test_14c306ed"
+    },
+    {
+        "type": "java",
+        "name": "MammalInt",
+        "request": "launch",
+        "mainClass": "com.example.classdemo.interfaceDemo.MammalInt",
+        "projectName": "test_14c306ed"
+    },
+    {
+        "type": "java",
+        "name": "AbstractDemo",
+        "request": "launch",
+        "mainClass": "com.example.classdemo.AbstractDemo",
+        "projectName": "test_14c306ed"
+    },
+    {
+        "type": "java",
+        "name": "polymorphicClass",
+        "request": "launch",
+        "mainClass": "com.example.classdemo.polymorphicClass.polymorphicClass",
+        "projectName": "test_14c306ed"
+    },
+    {
+        "type": "java",
+        "name": "TestDog",
+        "request": "launch",
+        "mainClass": "com.example.classdemo.overrideClass.TestDog",
+        "projectName": "test_14c306ed"
+    },
+    {
+        "type": "java",
+        "name": "Test",
+        "request": "launch",
+        "mainClass": "com.example.classdemo.extendsClass.Test",
+        "projectName": "test_14c306ed"
+    },
+    {
+        "type": "java",
         "name": "WaitNotifyExample",
         "request": "launch",
         "mainClass": "com.example.pubby.WaitNotifyExample",

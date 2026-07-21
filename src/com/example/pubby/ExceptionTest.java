@@ -10,8 +10,24 @@ public class ExceptionTest {
             ExceptionTest exceptionTest = new ExceptionTest();
             // exceptionTest.readFile("src/static/files/readDemo.txt");
             exceptionTest.test5();
+
         } catch (Exception e) {
             System.out.println("异常信息：" + e.toString());
+            e.printStackTrace();
+        }
+        // 自定义异常使用
+
+        CheckingAccount c = new CheckingAccount(101);
+        System.out.println("Depositing $500...");
+        c.deposit(500.00);
+        try {
+            System.out.println("\nWithdrawing $100...");
+            c.withdraw(100.00);
+            System.out.println("\nWithdrawing $600...");
+            c.withdraw(600.00);
+        } catch (InsufficientFundsException e) {
+            System.out.println("Sorry, but you are short $"
+                    + e.getAmount());
             e.printStackTrace();
         }
     }
@@ -100,6 +116,13 @@ public class ExceptionTest {
             a[0] = 6;
             System.out.println("First element value: " + a[0]);
             System.out.println("The finally statement is executed");
+        }
+    }
+
+    // 自定义异常
+    public class CustomException extends Exception {
+        public CustomException(String message) {
+            super(message);
         }
     }
 }
