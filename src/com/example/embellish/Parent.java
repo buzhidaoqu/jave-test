@@ -7,6 +7,7 @@ public class Parent {
     private String pri = "private变量"; // 仅Parent类能访问
 
     public void pubMethod() {
+        System.out.println(pub);
     }
 
     protected void proMethod() {
