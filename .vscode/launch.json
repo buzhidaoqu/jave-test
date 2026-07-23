@@ -6,6 +6,13 @@
   "configurations": [
     {
       "type": "java",
+      "name": "ArrayListTest",
+      "request": "launch",
+      "mainClass": "com.example.high.ArrayListTest",
+      "projectName": "test_14c306ed"
+    },
+    {
+      "type": "java",
       "name": "ReflectionDemo",
       "request": "launch",
       "mainClass": "com.example.classdemo.ReflectionDemo",
