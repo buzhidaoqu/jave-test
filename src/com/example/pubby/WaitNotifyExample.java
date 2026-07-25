@@ -12,6 +12,7 @@ public class WaitNotifyExample {
                     try {
                         System.out.println("等待条件满足...");
                         lock.wait(); // 释放锁，等待
+                        System.out.println("释放锁");
                     } catch (InterruptedException e) {
                         e.printStackTrace();
                     }
@@ -38,4 +39,5 @@ public class WaitNotifyExample {
         waiter.start();
         notifier.start();
     }
+
 }

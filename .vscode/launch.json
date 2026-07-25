@@ -5,458 +5,493 @@
   "version": "0.2.0",
   "configurations": [
     {
-      "type": "java",
-      "name": "ArrayListTest",
-      "request": "launch",
-      "mainClass": "com.example.high.ArrayListTest",
-      "projectName": "test_14c306ed"
+        "type": "java",
+        "name": "FilesTest",
+        "request": "launch",
+        "mainClass": "com.example.high.FilesTest",
+        "projectName": "test_14c306ed"
     },
     {
-      "type": "java",
-      "name": "ReflectionDemo",
-      "request": "launch",
-      "mainClass": "com.example.classdemo.ReflectionDemo",
-      "projectName": "test_14c306ed"
+        "type": "java",
+        "name": "RunoobTest",
+        "request": "launch",
+        "mainClass": "com.example.high.RunoobTest",
+        "projectName": "test_14c306ed"
     },
     {
-      "type": "java",
-      "name": "MyClass",
-      "request": "launch",
-      "mainClass": "com.example.classdemo.enumDemo.MyClass",
-      "projectName": "test_14c306ed"
+        "type": "java",
+        "name": "IteratorTest",
+        "request": "launch",
+        "mainClass": "com.example.high.IteratorTest",
+        "projectName": "test_14c306ed"
     },
     {
-      "type": "java",
-      "name": "MammalInt",
-      "request": "launch",
-      "mainClass": "com.example.classdemo.interfaceDemo.MammalInt",
-      "projectName": "test_14c306ed"
+        "type": "java",
+        "name": "HashMapTest",
+        "request": "launch",
+        "mainClass": "com.example.high.HashMapTest",
+        "projectName": "test_14c306ed"
     },
     {
-      "type": "java",
-      "name": "AbstractDemo",
-      "request": "launch",
-      "mainClass": "com.example.classdemo.AbstractDemo",
-      "projectName": "test_14c306ed"
+        "type": "java",
+        "name": "HashSetTest",
+        "request": "launch",
+        "mainClass": "com.example.high.HashSetTest",
+        "projectName": "test_14c306ed"
     },
     {
-      "type": "java",
-      "name": "polymorphicClass",
-      "request": "launch",
-      "mainClass": "com.example.classdemo.polymorphicClass.polymorphicClass",
-      "projectName": "test_14c306ed"
+        "type": "java",
+        "name": "ArrayListTest",
+        "request": "launch",
+        "mainClass": "com.example.high.ArrayListTest",
+        "projectName": "test_14c306ed"
     },
     {
-      "type": "java",
-      "name": "TestDog",
-      "request": "launch",
-      "mainClass": "com.example.classdemo.overrideClass.TestDog",
-      "projectName": "test_14c306ed"
+        "type": "java",
+        "name": "ReflectionDemo",
+        "request": "launch",
+        "mainClass": "com.example.classdemo.ReflectionDemo",
+        "projectName": "test_14c306ed"
     },
     {
-      "type": "java",
-      "name": "Test",
-      "request": "launch",
-      "mainClass": "com.example.classdemo.extendsClass.Test",
-      "projectName": "test_14c306ed"
+        "type": "java",
+        "name": "MyClass",
+        "request": "launch",
+        "mainClass": "com.example.classdemo.enumDemo.MyClass",
+        "projectName": "test_14c306ed"
     },
     {
-      "type": "java",
-      "name": "WaitNotifyExample",
-      "request": "launch",
-      "mainClass": "com.example.pubby.WaitNotifyExample",
-      "projectName": "test_14c306ed"
+        "type": "java",
+        "name": "MammalInt",
+        "request": "launch",
+        "mainClass": "com.example.classdemo.interfaceDemo.MammalInt",
+        "projectName": "test_14c306ed"
     },
     {
-      "type": "java",
-      "name": "ExceptionTest",
-      "request": "launch",
-      "mainClass": "com.example.pubby.ExceptionTest",
-      "projectName": "test_14c306ed"
+        "type": "java",
+        "name": "AbstractDemo",
+        "request": "launch",
+        "mainClass": "com.example.classdemo.AbstractDemo",
+        "projectName": "test_14c306ed"
     },
     {
-      "type": "java",
-      "name": "ScannerTest",
-      "request": "launch",
-      "mainClass": "com.example.pubby.ScannerTest",
-      "projectName": "test_14c306ed"
+        "type": "java",
+        "name": "polymorphicClass",
+        "request": "launch",
+        "mainClass": "com.example.classdemo.polymorphicClass.polymorphicClass",
+        "projectName": "test_14c306ed"
     },
     {
-      "type": "java",
-      "name": "StreamFileIO",
-      "request": "launch",
-      "mainClass": "com.example.pubby.StreamFileIO",
-      "projectName": "test_14c306ed"
+        "type": "java",
+        "name": "TestDog",
+        "request": "launch",
+        "mainClass": "com.example.classdemo.overrideClass.TestDog",
+        "projectName": "test_14c306ed"
     },
     {
-      "type": "java",
-      "name": "ConstructorTest",
-      "request": "launch",
-      "mainClass": "com.example.pubby.ConstructorTest",
-      "projectName": "test_14c306ed"
+        "type": "java",
+        "name": "Test",
+        "request": "launch",
+        "mainClass": "com.example.classdemo.extendsClass.Test",
+        "projectName": "test_14c306ed"
     },
     {
-      "type": "java",
-      "name": "CleanerExample$Resource",
-      "request": "launch",
-      "mainClass": "com.example.pubby.CleanerExample$Resource",
-      "projectName": "test_14c306ed"
+        "type": "java",
+        "name": "WaitNotifyExample",
+        "request": "launch",
+        "mainClass": "com.example.pubby.WaitNotifyExample",
+        "projectName": "test_14c306ed"
     },
     {
-      "type": "java",
-      "name": "TestMethod",
-      "request": "launch",
-      "mainClass": "com.example.pubby.TestMethod",
-      "projectName": "test_14c306ed"
+        "type": "java",
+        "name": "ExceptionTest",
+        "request": "launch",
+        "mainClass": "com.example.pubby.ExceptionTest",
+        "projectName": "test_14c306ed"
     },
     {
-      "type": "java",
-      "name": "RegexExample1",
-      "request": "launch",
-      "mainClass": "com.example.pubby.RegexExample1",
-      "projectName": "test_14c306ed"
+        "type": "java",
+        "name": "ScannerTest",
+        "request": "launch",
+        "mainClass": "com.example.pubby.ScannerTest",
+        "projectName": "test_14c306ed"
     },
     {
-      "type": "java",
-      "name": "RunoobDateTest",
-      "request": "launch",
-      "mainClass": "com.example.pubby.RunoobDateTest",
-      "projectName": "test_14c306ed"
+        "type": "java",
+        "name": "StreamFileIO",
+        "request": "launch",
+        "mainClass": "com.example.pubby.StreamFileIO",
+        "projectName": "test_14c306ed"
     },
     {
-      "type": "java",
-      "name": "TestArray",
-      "request": "launch",
-      "mainClass": "com.example.pubby.TestArray",
-      "projectName": "test_14c306ed"
+        "type": "java",
+        "name": "ConstructorTest",
+        "request": "launch",
+        "mainClass": "com.example.pubby.ConstructorTest",
+        "projectName": "test_14c306ed"
     },
     {
-      "type": "java",
-      "name": "NumberText",
-      "request": "launch",
-      "mainClass": "com.example.pubby.NumberText",
-      "projectName": "test_14c306ed"
+        "type": "java",
+        "name": "CleanerExample$Resource",
+        "request": "launch",
+        "mainClass": "com.example.pubby.CleanerExample$Resource",
+        "projectName": "test_14c306ed"
     },
     {
-      "type": "java",
-      "name": "selfAddMinus",
-      "request": "launch",
-      "mainClass": "com.example.Minus.selfAddMinus",
-      "projectName": "test_14c306ed"
+        "type": "java",
+        "name": "TestMethod",
+        "request": "launch",
+        "mainClass": "com.example.pubby.TestMethod",
+        "projectName": "test_14c306ed"
     },
     {
-      "type": "java",
-      "name": "InstanceCounter",
-      "request": "launch",
-      "mainClass": "com.example.pubby.InstanceCounter",
-      "projectName": "test_14c306ed"
+        "type": "java",
+        "name": "RegexExample1",
+        "request": "launch",
+        "mainClass": "com.example.pubby.RegexExample1",
+        "projectName": "test_14c306ed"
     },
     {
-      "type": "java",
-      "name": "MyOtherClass",
-      "request": "launch",
-      "mainClass": "com.example.pubby.MyOtherClass",
-      "projectName": "test_14c306ed"
+        "type": "java",
+        "name": "RunoobDateTest",
+        "request": "launch",
+        "mainClass": "com.example.pubby.RunoobDateTest",
+        "projectName": "test_14c306ed"
     },
     {
-      "type": "java",
-      "name": "RunoobTest",
-      "request": "launch",
-      "mainClass": "com.example.pubby.RunoobTest",
-      "projectName": "test_14c306ed"
+        "type": "java",
+        "name": "TestArray",
+        "request": "launch",
+        "mainClass": "com.example.pubby.TestArray",
+        "projectName": "test_14c306ed"
     },
     {
-      "type": "java",
-      "name": "PrimitiveTypeTest",
-      "request": "launch",
-      "mainClass": "com.example.pubby.PrimitiveTypeTest",
-      "projectName": "test_14c306ed"
+        "type": "java",
+        "name": "NumberText",
+        "request": "launch",
+        "mainClass": "com.example.pubby.NumberText",
+        "projectName": "test_14c306ed"
     },
     {
-      "type": "java",
-      "name": "EmployeeTest",
-      "request": "launch",
-      "mainClass": "com.example.pubby.EmployeeTest",
-      "projectName": "test_14c306ed"
+        "type": "java",
+        "name": "selfAddMinus",
+        "request": "launch",
+        "mainClass": "com.example.Minus.selfAddMinus",
+        "projectName": "test_14c306ed"
     },
     {
-      "type": "java",
-      "name": "Pubby",
-      "request": "launch",
-      "mainClass": "com.example.pubby.Pubby",
-      "projectName": "test_14c306ed"
+        "type": "java",
+        "name": "InstanceCounter",
+        "request": "launch",
+        "mainClass": "com.example.pubby.InstanceCounter",
+        "projectName": "test_14c306ed"
     },
     {
-      "type": "java",
-      "name": "Test3",
-      "request": "launch",
-      "mainClass": "com.plj.Stream.Test3",
-      "projectName": "test_14c306ed"
+        "type": "java",
+        "name": "MyOtherClass",
+        "request": "launch",
+        "mainClass": "com.example.pubby.MyOtherClass",
+        "projectName": "test_14c306ed"
     },
     {
-      "type": "java",
-      "name": "Test1",
-      "request": "launch",
-      "mainClass": "com.plj.Stream.Test1",
-      "projectName": "test_14c306ed"
+        "type": "java",
+        "name": "RunoobTest",
+        "request": "launch",
+        "mainClass": "com.example.pubby.RunoobTest",
+        "projectName": "test_14c306ed"
     },
     {
-      "type": "java",
-      "name": "Test3",
-      "request": "launch",
-      "mainClass": "com.plj.IO.Test3",
-      "projectName": "test_14c306ed"
+        "type": "java",
+        "name": "PrimitiveTypeTest",
+        "request": "launch",
+        "mainClass": "com.example.pubby.PrimitiveTypeTest",
+        "projectName": "test_14c306ed"
     },
     {
-      "type": "java",
-      "name": "Test2",
-      "request": "launch",
-      "mainClass": "com.plj.IO.Test2",
-      "projectName": "test_14c306ed"
+        "type": "java",
+        "name": "EmployeeTest",
+        "request": "launch",
+        "mainClass": "com.example.pubby.EmployeeTest",
+        "projectName": "test_14c306ed"
     },
     {
-      "type": "java",
-      "name": "Test1",
-      "request": "launch",
-      "mainClass": "com.plj.IO.Test1",
-      "projectName": "test_14c306ed"
+        "type": "java",
+        "name": "Pubby",
+        "request": "launch",
+        "mainClass": "com.example.pubby.Pubby",
+        "projectName": "test_14c306ed"
     },
     {
-      "type": "java",
-      "name": "FileTest2",
-      "request": "launch",
-      "mainClass": "com.plj.Files.FileTest2",
-      "projectName": "test_14c306ed"
+        "type": "java",
+        "name": "Test3",
+        "request": "launch",
+        "mainClass": "com.plj.Stream.Test3",
+        "projectName": "test_14c306ed"
     },
     {
-      "type": "java",
-      "name": "FileTest",
-      "request": "launch",
-      "mainClass": "com.plj.Files.FileTest",
-      "projectName": "test_14c306ed"
+        "type": "java",
+        "name": "Test1",
+        "request": "launch",
+        "mainClass": "com.plj.Stream.Test1",
+        "projectName": "test_14c306ed"
     },
     {
-      "type": "java",
-      "name": "StringDemo01",
-      "request": "launch",
-      "mainClass": "com.plj.String.StringDemo01",
-      "projectName": "test_14c306ed"
+        "type": "java",
+        "name": "Test3",
+        "request": "launch",
+        "mainClass": "com.plj.IO.Test3",
+        "projectName": "test_14c306ed"
     },
     {
-      "type": "java",
-      "name": "RegDemo02",
-      "request": "launch",
-      "mainClass": "com.plj.Reg.RegDemo02",
-      "projectName": "test_14c306ed"
+        "type": "java",
+        "name": "Test2",
+        "request": "launch",
+        "mainClass": "com.plj.IO.Test2",
+        "projectName": "test_14c306ed"
     },
     {
-      "type": "java",
-      "name": "RegDemo01",
-      "request": "launch",
-      "mainClass": "com.plj.Reg.RegDemo01",
-      "projectName": "test_14c306ed"
+        "type": "java",
+        "name": "Test1",
+        "request": "launch",
+        "mainClass": "com.plj.IO.Test1",
+        "projectName": "test_14c306ed"
     },
     {
-      "type": "java",
-      "name": "RunoobTest02",
-      "request": "launch",
-      "mainClass": "com.plj.Date.RunoobTest02",
-      "projectName": "test_14c306ed"
+        "type": "java",
+        "name": "FileTest2",
+        "request": "launch",
+        "mainClass": "com.plj.Files.FileTest2",
+        "projectName": "test_14c306ed"
     },
     {
-      "type": "java",
-      "name": "RunoobTest01",
-      "request": "launch",
-      "mainClass": "com.plj.Date.RunoobTest01",
-      "projectName": "test_14c306ed"
+        "type": "java",
+        "name": "FileTest",
+        "request": "launch",
+        "mainClass": "com.plj.Files.FileTest",
+        "projectName": "test_14c306ed"
     },
     {
-      "type": "java",
-      "name": "ArrayDemo3",
-      "request": "launch",
-      "mainClass": "com.plj.Array.ArrayDemo3",
-      "projectName": "test_14c306ed"
+        "type": "java",
+        "name": "StringDemo01",
+        "request": "launch",
+        "mainClass": "com.plj.String.StringDemo01",
+        "projectName": "test_14c306ed"
     },
     {
-      "type": "java",
-      "name": "RunoobTest",
-      "request": "launch",
-      "mainClass": "com.plj.StringBuffer.RunoobTest",
-      "projectName": "test_14c306ed"
+        "type": "java",
+        "name": "RegDemo02",
+        "request": "launch",
+        "mainClass": "com.plj.Reg.RegDemo02",
+        "projectName": "test_14c306ed"
     },
     {
-      "type": "java",
-      "name": "Test",
-      "request": "launch",
-      "mainClass": "com.example.noembellish.Test",
-      "projectName": "test_14c306ed"
+        "type": "java",
+        "name": "RegDemo01",
+        "request": "launch",
+        "mainClass": "com.plj.Reg.RegDemo01",
+        "projectName": "test_14c306ed"
     },
     {
-      "type": "java",
-      "name": "ChildInSamePackage",
-      "request": "launch",
-      "mainClass": "com.example.embellish.ChildInSamePackage",
-      "projectName": "test_14c306ed"
+        "type": "java",
+        "name": "RunoobTest02",
+        "request": "launch",
+        "mainClass": "com.plj.Date.RunoobTest02",
+        "projectName": "test_14c306ed"
     },
     {
-      "type": "java",
-      "name": "TestShape",
-      "request": "launch",
-      "mainClass": "com.plj.Abs.Shape1.TestShape",
-      "projectName": "test_14c306ed"
+        "type": "java",
+        "name": "RunoobTest01",
+        "request": "launch",
+        "mainClass": "com.plj.Date.RunoobTest01",
+        "projectName": "test_14c306ed"
     },
     {
-      "type": "java",
-      "name": "Test",
-      "request": "launch",
-      "mainClass": "com.plj.Opp.opptest2.Test",
-      "projectName": "test_14c306ed"
+        "type": "java",
+        "name": "ArrayDemo3",
+        "request": "launch",
+        "mainClass": "com.plj.Array.ArrayDemo3",
+        "projectName": "test_14c306ed"
     },
     {
-      "type": "java",
-      "name": "Test",
-      "request": "launch",
-      "mainClass": "com.plj.Opp.opptest1.Test",
-      "projectName": "test_14c306ed"
+        "type": "java",
+        "name": "RunoobTest",
+        "request": "launch",
+        "mainClass": "com.plj.StringBuffer.RunoobTest",
+        "projectName": "test_14c306ed"
     },
     {
-      "type": "java",
-      "name": "Test1",
-      "request": "launch",
-      "mainClass": "com.plj.Compute.Test1",
-      "projectName": "test_14c306ed"
+        "type": "java",
+        "name": "Test",
+        "request": "launch",
+        "mainClass": "com.example.noembellish.Test",
+        "projectName": "test_14c306ed"
     },
     {
-      "type": "java",
-      "name": "MethodDemo2",
-      "request": "launch",
-      "mainClass": "com.plj.Method.MethodDemo2",
-      "projectName": "test_14c306ed"
+        "type": "java",
+        "name": "ChildInSamePackage",
+        "request": "launch",
+        "mainClass": "com.example.embellish.ChildInSamePackage",
+        "projectName": "test_14c306ed"
     },
     {
-      "type": "java",
-      "name": "MethodDemo1",
-      "request": "launch",
-      "mainClass": "com.plj.Method.MethodDemo1",
-      "projectName": "test_14c306ed"
+        "type": "java",
+        "name": "TestShape",
+        "request": "launch",
+        "mainClass": "com.plj.Abs.Shape1.TestShape",
+        "projectName": "test_14c306ed"
     },
     {
-      "type": "java",
-      "name": "ArrayDemo1",
-      "request": "launch",
-      "mainClass": "com.plj.Array.ArrayDemo1",
-      "projectName": "test_14c306ed"
+        "type": "java",
+        "name": "Test",
+        "request": "launch",
+        "mainClass": "com.plj.Opp.opptest2.Test",
+        "projectName": "test_14c306ed"
     },
     {
-      "type": "java",
-      "name": "ArrayDemo",
-      "request": "launch",
-      "mainClass": "com.plj.Array.ArrayDemo",
-      "projectName": "test_14c306ed"
+        "type": "java",
+        "name": "Test",
+        "request": "launch",
+        "mainClass": "com.plj.Opp.opptest1.Test",
+        "projectName": "test_14c306ed"
     },
     {
-      "type": "java",
-      "name": "Looploop",
-      "request": "launch",
-      "mainClass": "com.plj.judge.Looploop",
-      "projectName": "test_14c306ed"
+        "type": "java",
+        "name": "Test1",
+        "request": "launch",
+        "mainClass": "com.plj.Compute.Test1",
+        "projectName": "test_14c306ed"
     },
     {
-      "type": "java",
-      "name": "BreakDemo",
-      "request": "launch",
-      "mainClass": "com.plj.judge.BreakDemo",
-      "projectName": "test_14c306ed"
+        "type": "java",
+        "name": "MethodDemo2",
+        "request": "launch",
+        "mainClass": "com.plj.Method.MethodDemo2",
+        "projectName": "test_14c306ed"
     },
     {
-      "type": "java",
-      "name": "WhileDemo",
-      "request": "launch",
-      "mainClass": "com.plj.judge.WhileDemo",
-      "projectName": "test_14c306ed"
+        "type": "java",
+        "name": "MethodDemo1",
+        "request": "launch",
+        "mainClass": "com.plj.Method.MethodDemo1",
+        "projectName": "test_14c306ed"
     },
     {
-      "type": "java",
-      "name": "ForDemo",
-      "request": "launch",
-      "mainClass": "com.plj.judge.ForDemo",
-      "projectName": "test_14c306ed"
+        "type": "java",
+        "name": "ArrayDemo1",
+        "request": "launch",
+        "mainClass": "com.plj.Array.ArrayDemo1",
+        "projectName": "test_14c306ed"
     },
     {
-      "type": "java",
-      "name": "App",
-      "request": "launch",
-      "mainClass": "App",
-      "projectName": "test_14c306ed"
+        "type": "java",
+        "name": "ArrayDemo",
+        "request": "launch",
+        "mainClass": "com.plj.Array.ArrayDemo",
+        "projectName": "test_14c306ed"
     },
     {
-      "type": "java",
-      "name": "SwitchDemo",
-      "request": "launch",
-      "mainClass": "com.plj.judge.SwitchDemo",
-      "projectName": "test_14c306ed"
+        "type": "java",
+        "name": "Looploop",
+        "request": "launch",
+        "mainClass": "com.plj.judge.Looploop",
+        "projectName": "test_14c306ed"
     },
     {
-      "type": "java",
-      "name": "IfDemo",
-      "request": "launch",
-      "mainClass": "com.plj.judge.IfDemo",
-      "projectName": "test_14c306ed"
+        "type": "java",
+        "name": "BreakDemo",
+        "request": "launch",
+        "mainClass": "com.plj.judge.BreakDemo",
+        "projectName": "test_14c306ed"
     },
     {
-      "type": "java",
-      "name": "OperatorDemo7",
-      "request": "launch",
-      "mainClass": "com.plj.Operator.OperatorDemo7",
-      "projectName": "test_14c306ed"
+        "type": "java",
+        "name": "WhileDemo",
+        "request": "launch",
+        "mainClass": "com.plj.judge.WhileDemo",
+        "projectName": "test_14c306ed"
     },
     {
-      "type": "java",
-      "name": "Demo3",
-      "request": "launch",
-      "mainClass": "com.plj.Operator.Demo3",
-      "projectName": "test_14c306ed"
+        "type": "java",
+        "name": "ForDemo",
+        "request": "launch",
+        "mainClass": "com.plj.judge.ForDemo",
+        "projectName": "test_14c306ed"
     },
     {
-      "type": "java",
-      "name": "Demo4",
-      "request": "launch",
-      "mainClass": "com.plj.Operator.Demo4",
-      "projectName": "test_14c306ed"
+        "type": "java",
+        "name": "App",
+        "request": "launch",
+        "mainClass": "App",
+        "projectName": "test_14c306ed"
     },
     {
-      "type": "java",
-      "name": "OperatorExercise",
-      "request": "launch",
-      "mainClass": "com.plj.Operator.OperatorExercise",
-      "projectName": "test_14c306ed"
+        "type": "java",
+        "name": "SwitchDemo",
+        "request": "launch",
+        "mainClass": "com.plj.judge.SwitchDemo",
+        "projectName": "test_14c306ed"
     },
     {
-      "type": "java",
-      "name": "OperatorDemo1",
-      "request": "launch",
-      "mainClass": "com.plj.Operator.OperatorDemo1",
-      "projectName": "test_14c306ed"
+        "type": "java",
+        "name": "IfDemo",
+        "request": "launch",
+        "mainClass": "com.plj.judge.IfDemo",
+        "projectName": "test_14c306ed"
     },
     {
-      "type": "java",
-      "name": "ScannerDemo1",
-      "request": "launch",
-      "mainClass": "com.plj.scanners.ScannerDemo1",
-      "projectName": "test_14c306ed"
+        "type": "java",
+        "name": "OperatorDemo7",
+        "request": "launch",
+        "mainClass": "com.plj.Operator.OperatorDemo7",
+        "projectName": "test_14c306ed"
     },
     {
-      "type": "java",
-      "name": "HelloWorld",
-      "request": "launch",
-      "mainClass": "com.plj.test.HelloWorld",
-      "projectName": "test_14c306ed"
+        "type": "java",
+        "name": "Demo3",
+        "request": "launch",
+        "mainClass": "com.plj.Operator.Demo3",
+        "projectName": "test_14c306ed"
     },
     {
-      "type": "java",
-      "name": "Current File",
-      "request": "launch",
-      "mainClass": "${file}"
+        "type": "java",
+        "name": "Demo4",
+        "request": "launch",
+        "mainClass": "com.plj.Operator.Demo4",
+        "projectName": "test_14c306ed"
+    },
+    {
+        "type": "java",
+        "name": "OperatorExercise",
+        "request": "launch",
+        "mainClass": "com.plj.Operator.OperatorExercise",
+        "projectName": "test_14c306ed"
+    },
+    {
+        "type": "java",
+        "name": "OperatorDemo1",
+        "request": "launch",
+        "mainClass": "com.plj.Operator.OperatorDemo1",
+        "projectName": "test_14c306ed"
+    },
+    {
+        "type": "java",
+        "name": "ScannerDemo1",
+        "request": "launch",
+        "mainClass": "com.plj.scanners.ScannerDemo1",
+        "projectName": "test_14c306ed"
+    },
+    {
+        "type": "java",
+        "name": "HelloWorld",
+        "request": "launch",
+        "mainClass": "com.plj.test.HelloWorld",
+        "projectName": "test_14c306ed"
+    },
+    {
+        "type": "java",
+        "name": "Current File",
+        "request": "launch",
+        "mainClass": "${file}"
     }
-  ]
+]
 }
