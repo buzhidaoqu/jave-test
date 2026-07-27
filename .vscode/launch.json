@@ -6,6 +6,34 @@
   "configurations": [
     {
         "type": "java",
+        "name": "GreetingServer",
+        "request": "launch",
+        "mainClass": "com.example.high.GreetingServer",
+        "projectName": "test_14c306ed"
+    },
+    {
+        "type": "java",
+        "name": "GreetingClient",
+        "request": "launch",
+        "mainClass": "com.example.high.GreetingClient",
+        "projectName": "test_14c306ed"
+    },
+    {
+        "type": "java",
+        "name": "SerializableTest",
+        "request": "launch",
+        "mainClass": "com.example.high.SerializableTest",
+        "projectName": "test_14c306ed"
+    },
+    {
+        "type": "java",
+        "name": "GenericMethodTest",
+        "request": "launch",
+        "mainClass": "com.example.high.GenericMethodTest",
+        "projectName": "test_14c306ed"
+    },
+    {
+        "type": "java",
         "name": "FilesTest",
         "request": "launch",
         "mainClass": "com.example.high.FilesTest",
