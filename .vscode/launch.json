@@ -6,6 +6,34 @@
   "configurations": [
     {
         "type": "java",
+        "name": "ThreadComprehensiveDemo",
+        "request": "launch",
+        "mainClass": "com.example.high.ThreadComprehensiveDemo",
+        "projectName": "test_14c306ed"
+    },
+    {
+        "type": "java",
+        "name": "ThreadClassDemo",
+        "request": "launch",
+        "mainClass": "com.example.high.ThreadClassDemo",
+        "projectName": "test_14c306ed"
+    },
+    {
+        "type": "java",
+        "name": "TestThread",
+        "request": "launch",
+        "mainClass": "com.example.high.TestThread",
+        "projectName": "test_14c306ed"
+    },
+    {
+        "type": "java",
+        "name": "SendEmail",
+        "request": "launch",
+        "mainClass": "com.example.high.SendEmail",
+        "projectName": "test_14c306ed"
+    },
+    {
+        "type": "java",
         "name": "GreetingServer",
         "request": "launch",
         "mainClass": "com.example.high.GreetingServer",
