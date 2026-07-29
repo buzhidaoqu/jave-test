@@ -6,6 +6,20 @@
   "configurations": [
     {
         "type": "java",
+        "name": "GetIP",
+        "request": "launch",
+        "mainClass": "com.example.high.GetIP",
+        "projectName": "test_14c306ed"
+    },
+    {
+        "type": "java",
+        "name": "StringDemo",
+        "request": "launch",
+        "mainClass": "com.example.test.StringDemo",
+        "projectName": "test_14c306ed"
+    },
+    {
+        "type": "java",
         "name": "ThreadComprehensiveDemo",
         "request": "launch",
         "mainClass": "com.example.high.ThreadComprehensiveDemo",
