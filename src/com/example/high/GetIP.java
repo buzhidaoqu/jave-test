@@ -15,7 +15,8 @@ public class GetIP {
             // getLocalIP();
             // getRemoteFileSize();
             // getRemoteFileDate();
-            getRemoteFileHeaders();
+            // getRemoteFileHeaders();
+            parseURL();
         } catch (Exception e) {
             e.printStackTrace();
         }
@@ -82,4 +83,18 @@ public class GetIP {
             System.out.println(key + ": " + httpCon.getHeaderField(key));
         }
     }
+    // 解析 URL
+
+    public static void parseURL() throws Exception {
+        URL url = new URL("http://www.runoob.com/html/html-tutorial.html");
+        System.out.println("URL 是 " + url.toString());
+        System.out.println("协议是 " + url.getProtocol());
+        System.out.println("文件名是 " + url.getFile());
+        System.out.println("主机是 " + url.getHost());
+        System.out.println("路径是 " + url.getPath());
+        System.out.println("端口号是 " + url.getPort());
+        System.out.println("默认端口号是 "
+                + url.getDefaultPort());
+    }
+
 }

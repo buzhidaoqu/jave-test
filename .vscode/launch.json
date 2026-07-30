@@ -6,6 +6,13 @@
   "configurations": [
     {
         "type": "java",
+        "name": "TwoThreadAlive",
+        "request": "launch",
+        "mainClass": "com.example.threadtest.TwoThreadAlive",
+        "projectName": "test_14c306ed"
+    },
+    {
+        "type": "java",
         "name": "GetIP",
         "request": "launch",
         "mainClass": "com.example.high.GetIP",

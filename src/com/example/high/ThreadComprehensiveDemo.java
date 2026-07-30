@@ -128,50 +128,53 @@ class DeadlockDemo {
                 lockA.unlock();
             }
         }, "Safe-Thread2").start();
+
+        System.out.println("所有线程已执行完成");
     }
+
 }
 
 public class ThreadComprehensiveDemo {
     public static void main(String[] args) throws InterruptedException {
-        System.out.println("=== 1. 线程同步与线程间通信演示 ===");
+        // System.out.println("=== 1. 线程同步与线程间通信演示 ===");
 
-        Warehouse warehouse = new Warehouse();
+        // Warehouse warehouse = new Warehouse();
 
-        Thread producer = new Thread(() -> {
-            for (int i = 1; i <= 10; i++) {
-                try {
-                    warehouse.produce(i);
-                    Thread.sleep(500);
-                } catch (InterruptedException e) {
-                    Thread.currentThread().interrupt();
-                    break;
-                }
-            }
-            System.out.println("生产者完成生产任务");
-        }, "生产者");
-
-        Thread consumer = new Thread(() -> {
-            for (int i = 1; i <= 10; i++) {
-                try {
-                    warehouse.consume();
-                    Thread.sleep(800);
-                } catch (InterruptedException e) {
-                    Thread.currentThread().interrupt();
-                    break;
-                }
-            }
-            System.out.println("消费者完成消费任务");
-        }, "消费者");
-
-        producer.start();
-        consumer.start();
-
-        producer.join();
-        consumer.join();
-
-        // System.out.println("\n=== 2. 避免死锁（正确示例） ===");
-        // DeadlockDemo.correctOrder();
+        // Thread producer = new Thread(() -> {
+        // for (int i = 1; i <= 10; i++) {
+        // try {
+        // warehouse.produce(i);
         // Thread.sleep(500);
+        // } catch (InterruptedException e) {
+        // Thread.currentThread().interrupt();
+        // break;
+        // }
+        // }
+        // System.out.println("生产者完成生产任务");
+        // }, "生产者");
+
+        // Thread consumer = new Thread(() -> {
+        // for (int i = 1; i <= 10; i++) {
+        // try {
+        // warehouse.consume();
+        // Thread.sleep(800);
+        // } catch (InterruptedException e) {
+        // Thread.currentThread().interrupt();
+        // break;
+        // }
+        // }
+        // System.out.println("消费者完成消费任务");
+        // }, "消费者");
+
+        // producer.start();
+        // consumer.start();
+
+        // producer.join();
+        // consumer.join();
+
+        System.out.println("\n=== 2. 避免死锁（正确示例） ===");
+        DeadlockDemo.correctOrder();
+        Thread.sleep(2000);
 
         // System.out.println("\n=== 3. 线程控制演示 ===");
 
