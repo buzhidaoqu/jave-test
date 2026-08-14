@@ -6,6 +6,13 @@
   "configurations": [
     {
         "type": "java",
+        "name": "MysqlDemo",
+        "request": "launch",
+        "mainClass": "com.example.mysqltest.MysqlDemo",
+        "projectName": "test_14c306ed"
+    },
+    {
+        "type": "java",
         "name": "MySQLDemo",
         "request": "launch",
         "mainClass": "com.plj.test.MySQLDemo",
