@@ -6,6 +6,13 @@
   "configurations": [
     {
         "type": "java",
+        "name": "App",
+        "request": "launch",
+        "mainClass": "com.example.App",
+        "projectName": "hello-maven"
+    },
+    {
+        "type": "java",
         "name": "MysqlDemo",
         "request": "launch",
         "mainClass": "com.example.mysqltest.MysqlDemo",

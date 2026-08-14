@@ -1,13 +1,10 @@
 package com.example;
 
-/**
- * Hello world!
- *
- */
-public class App 
-{
-    public static void main( String[] args )
-    {
-        System.out.println( "Hello World!" );
+import com.google.common.collect.Lists;
+
+public class App {
+    public static void main(String[] args) {
+        var list = Lists.newArrayList("Hello", "Maven", "World");
+        System.out.println(String.join(" ", list));
     }
 }
