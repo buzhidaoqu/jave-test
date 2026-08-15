@@ -9,22 +9,80 @@
     <name>hello-maven</name>
     <url>http://maven.apache.org</url>
     <properties>
+        <!-- §3.9 属性：统一管理版本，避免重复 -->
         <maven.compiler.release>17</maven.compiler.release>
-    </properties>
-    <dependencies>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+        <guava.version>33.3.1-jre</guava.version>
+        <junit.version>4.13.2</junit.version>
+        <surefire.version>3.2.5</surefire.version>
 
+        <!-- §5 profile 默认环境属性（被资源过滤引用） -->
+        <db.url>jdbc:mysql://localhost:3306/dev_db</db.url>
+        <db.username>root</db.username>
+        <db.password>root</db.password>
+    </properties>
+
+    <dependencies>
+        <!-- §3.5 依赖范围 scope=test：只在测试代码可用，主代码引用会编译报错 -->
         <dependency>
             <groupId>junit</groupId>
             <artifactId>junit</artifactId>
-            <version>3.8.1</version>
+            <version>${junit.version}</version>
             <scope>test</scope>
         </dependency>
 
+        <!-- §3.4 普通依赖 + §3.9 用属性引用版本 -->
         <dependency>
             <groupId>com.google.guava</groupId>
             <artifactId>guava</artifactId>
-            <version>33.3.1-jre</version>
+            <version>${guava.version}</version>
         </dependency>
 
     </dependencies>
+
+    <!-- §5 多环境 profile：mvn package -Pprod 切换 -->
+    <profiles>
+        <profile>
+            <id>dev</id>
+            <activation>
+                <activeByDefault>true</activeByDefault>
+            </activation>
+        </profile>
+        <profile>
+            <id>prod</id>
+            <properties>
+                <db.url>jdbc:mysql://prod.server:3306/prod_db</db.url>
+                <db.username>prod_user</db.username>
+                <db.password>prod_secret</db.password>
+            </properties>
+        </profile>
+    </profiles>
+
+    <build>
+        <finalName>hello-app</finalName>   <!-- §3.7 build：打包文件名 -->
+        <resources>
+            <!-- §5 资源过滤：打包时把 ${db.url} 等替换为当前 profile 的值 -->
+            <resource>
+                <directory>src/main/resources</directory>
+                <filtering>true</filtering>
+            </resource>
+        </resources>
+        <plugins>
+            <!-- §3.7 / §4 编译插件，绑定 compile 阶段，按 Java 17 编译 -->
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-compiler-plugin</artifactId>
+                <configuration>
+                    <release>17</release>
+                </configuration>
+            </plugin>
+            <!-- §4 生命周期：surefire 绑定 test 阶段，执行单元测试 -->
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-surefire-plugin</artifactId>
+                <version>${surefire.version}</version>
+            </plugin>
+        </plugins>
+    </build>
+
 </project>
