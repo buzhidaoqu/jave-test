@@ -1,16 +1,20 @@
 package com.example;
 
-import org.junit.Test;
+import org.junit.jupiter.api.Test;
 
-import static org.junit.Assert.assertTrue;
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertTrue;
 
 /**
- * JUnit 4 风格单元测试（@Test 注解）
+ * JUnit 5（Jupiter）风格单元测试
  */
 public class AppTest {
 
     @Test
-    public void testApp() {
-        assertTrue(true);
+    void testGreet() {
+        App app = new App();
+        String result = app.greet();
+        assertTrue(result.contains("Hello"));
+        assertEquals("Hello Maven World", result);
     }
 }
