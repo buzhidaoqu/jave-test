@@ -5,11 +5,13 @@ on:
   push:
     branches: [main]
     paths:
-      - 'hello-maven/**'   # 只关心 hello-maven 子目录的改动，其他目录改动不触发
+      - 'hello-maven/**'                              # hello-maven 子目录改动触发
+      - '.github/workflows/hello-maven-ci.yml'        # workflow 自身改动也触发
   pull_request:
     branches: [main]
     paths:
       - 'hello-maven/**'
+      - '.github/workflows/hello-maven-ci.yml'
 
 jobs:
   build:
