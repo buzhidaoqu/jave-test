@@ -88,7 +88,7 @@
                 <artifactId>maven-compiler-plugin</artifactId>
                 <version>${compiler.version}</version>
                 <configuration>
-                    <release>17</release>
+                    <release>${maven.compiler.release}</release>
                 </configuration>
             </plugin>
             <!-- §4 生命周期：surefire 绑定 test 阶段，执行单元测试 -->
