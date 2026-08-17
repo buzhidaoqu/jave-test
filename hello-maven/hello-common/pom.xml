@@ -38,11 +38,7 @@
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-project-info-reports-plugin</artifactId>
             </plugin>
-            <!-- §14 项目文档：生成公共工具类的 API 文档 -->
-            <plugin>
-                <groupId>org.apache.maven.plugins</groupId>
-                <artifactId>maven-javadoc-plugin</artifactId>
-            </plugin>
+            <!-- 注：Javadoc API 文档由父 pom 的 <reporting> 统一配置，子模块自动继承，无需在此声明 -->
         </plugins>
     </build>
 </project>
