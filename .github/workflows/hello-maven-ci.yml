@@ -1,0 +1,56 @@
+name: hello-maven CI
+
+# 触发时机：推到 main 分支，或对 main 提 PR 时
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'hello-maven/**'   # 只关心 hello-maven 子目录的改动，其他目录改动不触发
+  pull_request:
+    branches: [main]
+    paths:
+      - 'hello-maven/**'
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    # 所有步骤都在 hello-maven 子目录里执行（仓库根是 test/，不是 Maven 项目）
+    defaults:
+      run:
+        working-directory: hello-maven
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          java-version: '17'
+          distribution: 'temurin'
+          cache: maven          # 自动缓存 ~/.m2/repository，加速依赖下载
+
+      - name: Build with Maven
+        run: mvn -B clean verify   # -B 批处理模式（非交互）；verify 跑完整生命周期
+
+      - name: Upload jar artifact
+        if: always()               # 即使测试失败也尝试上传，便于排查
+        uses: actions/upload-artifact@v4
+        with:
+          name: hello-maven-jar
+          path: |
+            hello-maven/hello-web/target/*.jar
+            hello-maven/hello-common/target/*.jar
+
+      - name: Build site (project docs)
+        run: mvn -B site           # 生成 target/site/ 项目文档
+
+      - name: Upload site docs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: hello-maven-site
+          path: |
+            hello-maven/hello-web/target/site/
+            hello-maven/hello-common/target/site/
