@@ -28,6 +28,11 @@
         <surefire.version>3.2.5</surefire.version>
         <compiler.version>3.13.0</compiler.version>
 
+        <!-- §14 项目文档（Maven Site）：统一插件版本 -->
+        <site.version>3.12.1</site.version>
+        <project-info.version>3.5.0</project-info.version>
+        <javadoc.version>3.6.3</javadoc.version>
+
         <!-- §5 profile 默认环境属性（被资源过滤引用） -->
         <db.url>jdbc:mysql://localhost:3306/dev_db</db.url>
         <db.username>root</db.username>
@@ -64,6 +69,22 @@
 
     <!-- 多模块：pluginManagement 统一插件版本与配置，子模块引用时不写 version -->
     <build>
+        <!-- §14 项目文档：父工程直接激活 site 相关插件，子模块继承即可
+             执行 `mvn site` 会在各模块 target/site 生成 HTML 文档 -->
+        <plugins>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-site-plugin</artifactId>
+            </plugin>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-project-info-reports-plugin</artifactId>
+            </plugin>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-javadoc-plugin</artifactId>
+            </plugin>
+        </plugins>
         <pluginManagement>
             <plugins>
                 <plugin>
@@ -87,9 +108,52 @@
                         <encoding>UTF-8</encoding>
                     </configuration>
                 </plugin>
+
+                <!-- §14 项目文档（Maven Site）相关插件，统一版本，子模块引用时不写 version -->
+                <!-- 生成项目站点首页：依赖报告、团队、源码仓库等（mvn site 触发） -->
+                <plugin>
+                    <groupId>org.apache.maven.plugins</groupId>
+                    <artifactId>maven-site-plugin</artifactId>
+                    <version>${site.version}</version>
+                </plugin>
+                <!-- 生成「项目信息」报告：依赖列表、许可证、团队、SCM 等 -->
+                <plugin>
+                    <groupId>org.apache.maven.plugins</groupId>
+                    <artifactId>maven-project-info-reports-plugin</artifactId>
+                    <version>${project-info.version}</version>
+                </plugin>
+                <!-- 生成 API 文档（Javadoc），作为站点的一部分 -->
+                <plugin>
+                    <groupId>org.apache.maven.plugins</groupId>
+                    <artifactId>maven-javadoc-plugin</artifactId>
+                    <version>${javadoc.version}</version>
+                    <configuration>
+                        <!-- 文档编码与源码一致 -->
+                        <encoding>UTF-8</encoding>
+                        <!-- 中文/特殊字符不报错 -->
+                        <docencoding>UTF-8</docencoding>
+                        <!-- 没写注释的类/方法不阻断 site 生成 -->
+                        <failOnError>false</failOnError>
+                        <doclint>none</doclint>
+                    </configuration>
+                </plugin>
             </plugins>
         </pluginManagement>
     </build>
+
+    <!-- §14 项目文档：站点元信息，site 报告里会展示（如「项目信息」页） -->
+    <description>hello-maven 多模块示例：演示依赖、资源过滤、profile 与 Maven Site 项目文档。</description>
+    <organization>
+        <name>Example Org</name>
+        <url>https://example.com</url>
+    </organization>
+    <developers>
+        <developer>
+            <id>dev</id>
+            <name>hello-maven developer</name>
+            <email>dev@example.com</email>
+        </developer>
+    </developers>
 
     <!-- §5 多环境 profile：mvn package -Pprod 切换 -->
     <profiles>
