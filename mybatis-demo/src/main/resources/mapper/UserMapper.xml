@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+    PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+    "https://mybatis.org/dtd/mybatis-3-mapper.dtd">
+
+<mapper namespace="com.example.mybatis.UserMapper">
+
+    <select id="findAll" resultType="com.example.mybatis.User">
+        SELECT id, name, age FROM user
+    </select>
+
+    <select id="findById" resultType="com.example.mybatis.User">
+        SELECT id, name, age FROM user WHERE id = #{id}
+    </select>
+
+    <insert id="insert" useGeneratedKeys="true" keyProperty="id">
+        INSERT INTO user (name, age) VALUES (#{name}, #{age})
+    </insert>
+
+    <update id="update">
+        UPDATE user SET name = #{name}, age = #{age} WHERE id = #{id}
+    </update>
+
+    <delete id="deleteById">
+        DELETE FROM user WHERE id = #{id}
+    </delete>
+
+</mapper>

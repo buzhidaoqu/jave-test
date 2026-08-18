@@ -1,0 +1,10 @@
+# Maven 编译产物（自动生成，不提交）
+target/
+
+# IDE 相关
+.idea/
+*.iml
+.vscode/
+
+# 系统文件
+.DS_Store
