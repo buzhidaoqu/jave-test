@@ -1,3 +1,5 @@
 0:0:0:0:0:0:0:1 - - [17/Aug/2026:17:56:57 +0800] "GET /my-webapp HTTP/1.1" 302 - http-bio-8080-exec-1 0
 0:0:0:0:0:0:0:1 - - [17/Aug/2026:17:56:58 +0800] "GET /my-webapp/ HTTP/1.1" 200 52 http-bio-8080-exec-3 640
 0:0:0:0:0:0:0:1 - - [17/Aug/2026:17:56:58 +0800] "GET /favicon.ico HTTP/1.1" 404 - http-bio-8080-exec-4 0
+0:0:0:0:0:0:0:1 - - [17/Aug/2026:18:22:42 +0800] "GET /sockjs-node/info?t=1786962157689 HTTP/1.1" 404 - http-bio-8080-exec-6 0
+0:0:0:0:0:0:0:1 - - [17/Aug/2026:18:54:53 +0800] "GET /sockjs-node/info?t=1786962225380 HTTP/1.1" 404 - http-bio-8080-exec-7 0
