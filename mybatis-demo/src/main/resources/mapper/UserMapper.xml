@@ -5,6 +5,8 @@
 
 <mapper namespace="com.example.mybatis.UserMapper">
 
+    <!-- ============ 原有基础 SQL ============ -->
+
     <select id="findAll" resultType="com.example.mybatis.User">
         SELECT id, name, age, email, status FROM user
     </select>
@@ -13,7 +15,7 @@
         SELECT id, name, age, email, status FROM user WHERE id = #{id}
     </select>
 
-    <!-- ============ 动态 SQL 示例 ============ -->
+    <!-- 原有动态 SQL 示例 -->
 
     <!-- 1. if 元素：每个条件满足才拼接，可多个叠加 -->
     <select id="searchByIf" parameterType="map" resultType="com.example.mybatis.User">
@@ -69,5 +71,31 @@
     <delete id="deleteById">
         DELETE FROM user WHERE id = #{id}
     </delete>
+
+    <!-- ============ 新增一对多关联映射 ============ -->
+
+    <!--
+        一对多关联映射（一个用户 -> 多个订单）：
+        - <id>/<result> 映射 User 自身的字段
+        - <collection property="orders" ofType="Order"> 把查出来的多行订单
+          归并封装进 User.orders 这个 List<Order>
+          * ofType 表示集合里每个元素的类型（Order）
+          * 注意这里用 ofType 而不是 javaType
+    -->
+    <resultMap id="userMap" type="com.example.mybatis.User">
+        <id     column="uid"   property="id"/>
+        <result column="uname" property="name"/>
+        <collection property="orders" ofType="com.example.mybatis.Order">
+            <id     column="oid"    property="id"/>
+            <result column="amount" property="amount"/>
+        </collection>
+    </resultMap>
+
+    <select id="findUserWithOrders" resultMap="userMap">
+        SELECT u.id AS uid, u.name AS uname, o.id AS oid, o.amount
+        FROM user u
+        LEFT JOIN orders o ON u.id = o.user_id
+        WHERE u.id = #{id}
+    </select>
 
 </mapper>

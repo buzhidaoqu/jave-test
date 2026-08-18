@@ -1,11 +1,14 @@
 package com.example.mybatis;
 
+import java.util.List;
+
 public class User {
     private Integer id;
     private String name;
     private Integer age;
     private String email;
     private String status;
+    private List<Order> orders; // 一对多：该用户下的订单列表
 
     public Integer getId() {
         return id;
@@ -47,9 +50,18 @@ public class User {
         this.status = status;
     }
 
+    public List<Order> getOrders() {
+        return orders;
+    }
+
+    public void setOrders(List<Order> orders) {
+        this.orders = orders;
+    }
+
     @Override
     public String toString() {
         return "User{id=" + id + ", name='" + name + "', age=" + age
-                + ", email='" + email + "', status='" + status + "'}";
+                + ", email='" + email + "', status='" + status
+                + "', orders=" + orders + "}";
     }
 }

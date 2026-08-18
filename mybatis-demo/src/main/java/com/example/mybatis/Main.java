@@ -8,6 +8,7 @@ import java.util.List;
 import java.util.Map;
 
 import com.example.mybatis.OrderMapper;
+import com.example.mybatis.UserMapper;
 
 public class Main {
     public static void main(String[] args) throws Exception {
@@ -25,9 +26,14 @@ public class Main {
             // users.forEach(System.out::println);
 
             // ===== 关联映射演示（一对一：订单 -> 用户） =====
-            System.out.println("\n=== findOrderWithUser（订单 id=1 及其用户） ===");
-            OrderMapper orderMapper = session.getMapper(OrderMapper.class);
-            System.out.println(orderMapper.findOrderWithUser(1));
+            // System.out.println("\n=== findOrderWithUser（订单 id=1 及其用户） ===");
+            // OrderMapper orderMapper = session.getMapper(OrderMapper.class);
+            // System.out.println(orderMapper.findOrderWithUser(1));
+
+            // ===== 关联映射演示（一对多：用户 -> 订单列表） =====
+            System.out.println("\n=== findUserWithOrders（用户 id=2 及其所有订单） ===");
+            UserMapper userMapper = session.getMapper(UserMapper.class);
+            System.out.println(userMapper.findUserWithOrders(2));
 
             // ===== 动态 SQL 演示 =====
 
