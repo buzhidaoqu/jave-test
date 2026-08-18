@@ -28,4 +28,36 @@
         WHERE o.id = #{id}
     </select>
 
+    <!--
+        综合关联：association（一对一用户）+ collection（一对多明细）共存于同一 resultMap
+    -->
+    <resultMap id="orderDetailMap" type="com.example.mybatis.Order">
+        <id     column="oid"    property="id"/>
+        <result column="amount" property="amount"/>
+
+        <!-- 一对一：这笔订单属于哪个用户 -->
+        <association property="user" javaType="com.example.mybatis.User">
+            <id     column="uid"   property="id"/>
+            <result column="uname" property="name"/>
+        </association>
+
+        <!-- 一对多：这笔订单包含哪些明细 -->
+        <collection property="items" ofType="com.example.mybatis.OrderItem">
+            <id     column="iid"   property="id"/>
+            <result column="iname" property="productName"/>
+            <result column="qty"   property="quantity"/>
+        </collection>
+    </resultMap>
+
+    <select id="findOrderDetail" resultMap="orderDetailMap">
+        SELECT
+            o.id AS oid, o.amount,
+            u.id AS uid, u.name AS uname,
+            i.id AS iid, i.product_name AS iname, i.quantity AS qty
+        FROM orders o
+        JOIN user u       ON o.user_id  = u.id
+        JOIN order_item i ON i.order_id = o.id
+        WHERE o.id = #{id}
+    </select>
+
 </mapper>

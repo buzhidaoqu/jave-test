@@ -26,14 +26,18 @@ public class Main {
             // users.forEach(System.out::println);
 
             // ===== 关联映射演示（一对一：订单 -> 用户） =====
-            // System.out.println("\n=== findOrderWithUser（订单 id=1 及其用户） ===");
-            // OrderMapper orderMapper = session.getMapper(OrderMapper.class);
-            // System.out.println(orderMapper.findOrderWithUser(1));
+            System.out.println("\n=== findOrderWithUser（订单 id=1 及其用户） ===");
+            OrderMapper orderMapper = session.getMapper(OrderMapper.class);
+            System.out.println(orderMapper.findOrderWithUser(1));
 
-            // ===== 关联映射演示（一对多：用户 -> 订单列表） =====
-            System.out.println("\n=== findUserWithOrders（用户 id=2 及其所有订单） ===");
-            UserMapper userMapper = session.getMapper(UserMapper.class);
-            System.out.println(userMapper.findUserWithOrders(2));
+            // // ===== 关联映射演示（一对多：用户 -> 订单列表） =====
+            // System.out.println("\n=== findUserWithOrders（用户 id=2 及其所有订单） ===");
+            // UserMapper userMapper = session.getMapper(UserMapper.class);
+            // System.out.println(userMapper.findUserWithOrders(2));
+
+            // ===== 综合关联：association(用户) + collection(明细) 共存 =====
+            // System.out.println("\n=== findOrderDetail（订单 id=1：用户 + 明细列表） ===");
+            // System.out.println(orderMapper.findOrderDetail(1));
 
             // ===== 动态 SQL 演示 =====
 
