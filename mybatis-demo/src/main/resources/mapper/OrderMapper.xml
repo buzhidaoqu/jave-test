@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+    PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+    "https://mybatis.org/dtd/mybatis-3-mapper.dtd">
+
+<mapper namespace="com.example.mybatis.OrderMapper">
+
+    <!--
+        一对一关联映射：
+        - <id>/<result> 映射 Order 自身的字段
+        - <association property="user" javaType="User"> 把查出来的用户列
+          封装进 Order.user 这个嵌套对象
+        - column 是 SQL 查出来的列名（注意别名），property 是 Java 对象的属性名
+    -->
+    <resultMap id="orderMap" type="com.example.mybatis.Order">
+        <id     column="oid"    property="id"/>
+        <result column="amount" property="amount"/>
+        <association property="user" javaType="com.example.mybatis.User">
+            <id     column="uid"   property="id"/>
+            <result column="uname" property="name"/>
+        </association>
+    </resultMap>
+
+    <select id="findOrderWithUser" resultMap="orderMap">
+        SELECT o.id AS oid, o.amount, u.id AS uid, u.name AS uname
+        FROM orders o
+        JOIN user u ON o.user_id = u.id
+        WHERE o.id = #{id}
+    </select>
+
+</mapper>

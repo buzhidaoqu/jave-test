@@ -7,6 +7,8 @@ import java.io.InputStream;
 import java.util.List;
 import java.util.Map;
 
+import com.example.mybatis.OrderMapper;
+
 public class Main {
     public static void main(String[] args) throws Exception {
         // 1. 读配置，建 SqlSessionFactory
@@ -21,6 +23,11 @@ public class Main {
             // System.out.println("=== 全部用户 ===");
             // List<User> users = mapper.findAll();
             // users.forEach(System.out::println);
+
+            // ===== 关联映射演示（一对一：订单 -> 用户） =====
+            System.out.println("\n=== findOrderWithUser（订单 id=1 及其用户） ===");
+            OrderMapper orderMapper = session.getMapper(OrderMapper.class);
+            System.out.println(orderMapper.findOrderWithUser(1));
 
             // ===== 动态 SQL 演示 =====
 
@@ -38,8 +45,8 @@ public class Main {
             // mapper.searchByChoose(chooseParams).forEach(System.out::println);
 
             // 3. foreach：按 id 列表批量查 IN (...)
-            System.out.println("\n=== findByIds（批量查 id=1,2,3） ===");
-            mapper.findByIds(List.of(1, 2, 3)).forEach(System.out::println);
+            // System.out.println("\n=== findByIds（批量查 id=1,2,3） ===");
+            // mapper.findByIds(List.of(1, 2, 3)).forEach(System.out::println);
 
             // // 按 id 查
             // System.out.println("\n=== id=1 ===");
