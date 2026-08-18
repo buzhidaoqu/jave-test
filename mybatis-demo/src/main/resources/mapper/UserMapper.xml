@@ -6,19 +6,64 @@
 <mapper namespace="com.example.mybatis.UserMapper">
 
     <select id="findAll" resultType="com.example.mybatis.User">
-        SELECT id, name, age FROM user
+        SELECT id, name, age, email, status FROM user
     </select>
 
     <select id="findById" resultType="com.example.mybatis.User">
-        SELECT id, name, age FROM user WHERE id = #{id}
+        SELECT id, name, age, email, status FROM user WHERE id = #{id}
+    </select>
+
+    <!-- ============ 动态 SQL 示例 ============ -->
+
+    <!-- 1. if 元素：每个条件满足才拼接，可多个叠加 -->
+    <select id="searchByIf" parameterType="map" resultType="com.example.mybatis.User">
+        SELECT id, name, age, email, status FROM user
+        <where>
+            <if test="name != null and name != ''">
+                AND name LIKE CONCAT('%', #{name}, '%')
+            </if>
+            <if test="email != null and email != ''">
+                AND email = #{email}
+            </if>
+            <if test="age != null">
+                AND age = #{age}
+            </if>
+        </where>
+    </select>
+
+    <!-- 2. choose/when/otherwise 元素：多选一，只拼第一个命中的 -->
+    <select id="searchByChoose" parameterType="map" resultType="com.example.mybatis.User">
+        SELECT id, name, age, email, status FROM user
+        <where>
+            <choose>
+                <when test="name != null and name != ''">
+                    AND name LIKE CONCAT('%', #{name}, '%')
+                </when>
+                <when test="email != null and email != ''">
+                    AND email = #{email}
+                </when>
+                <otherwise>
+                    AND status = 'ACTIVE'
+                </otherwise>
+            </choose>
+        </where>
+    </select>
+
+    <!-- 3. foreach 元素：遍历集合拼 IN (...) -->
+    <select id="findByIds" resultType="com.example.mybatis.User">
+        SELECT id, name, age, email, status FROM user
+        WHERE id IN
+        <foreach collection="list" item="id" open="(" close=")" separator=",">
+            #{id}
+        </foreach>
     </select>
 
     <insert id="insert" useGeneratedKeys="true" keyProperty="id">
-        INSERT INTO user (name, age) VALUES (#{name}, #{age})
+        INSERT INTO user (name, age, email, status) VALUES (#{name}, #{age}, #{email}, #{status})
     </insert>
 
     <update id="update">
-        UPDATE user SET name = #{name}, age = #{age} WHERE id = #{id}
+        UPDATE user SET name = #{name}, age = #{age}, email = #{email}, status = #{status} WHERE id = #{id}
     </update>
 
     <delete id="deleteById">
