@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+    PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+    "https://mybatis.org/dtd/mybatis-3-mapper.dtd">
+
+<mapper namespace="com.example.springmybatis.mapper.UserMapper">
+
+    <select id="findAll" resultType="User">
+        SELECT id, name, age, email, status FROM user
+    </select>
+
+    <select id="findById" resultType="User">
+        SELECT id, name, age, email, status FROM user WHERE id = #{id}
+    </select>
+
+    <insert id="insert" useGeneratedKeys="true" keyProperty="id">
+        INSERT INTO user (name, age, email, status) VALUES (#{name}, #{age}, #{email}, #{status})
+    </insert>
+
+    <!-- 动态 SQL：if 元素 -->
+    <select id="searchByIf" parameterType="map" resultType="User">
+        SELECT id, name, age, email, status FROM user
+        <where>
+            <if test="name != null and name != ''">
+                AND name LIKE CONCAT('%', #{name}, '%')
+            </if>
+            <if test="age != null">
+                AND age = #{age}
+            </if>
+        </where>
+    </select>
+
+</mapper>
