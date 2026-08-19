@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+    PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+    "https://mybatis.org/dtd/mybatis-3-mapper.dtd">
+
+<mapper namespace="com.example.springmybatisplus.mapper.UserOrderMapper">
+
+    <!--
+        复杂多表 + 动态 SQL：
+        - 多表：user LEFT JOIN orders（保留没有订单的用户，orderCount/totalAmount 为 0/NULL）
+        - 动态：<if> 实现 nameKeyword、minAmount 可选筛选
+        - 聚合：GROUP BY 用户，统计订单数与总额
+        注意：resultType 用 UserOrderVO（每行结果类型），不是 List
+    -->
+    <select id="queryUserOrderStat" resultType="com.example.springmybatisplus.entity.UserOrderVO">
+        SELECT
+            u.id          AS userId,
+            u.name        AS userName,
+            COUNT(o.id)   AS orderCount,
+            SUM(o.amount) AS totalAmount
+        FROM user u
+        LEFT JOIN orders o ON u.id = o.user_id
+        <where>
+            <if test="nameKeyword != null and nameKeyword != ''">
+                AND u.name LIKE CONCAT('%', #{nameKeyword}, '%')
+            </if>
+            <if test="minAmount != null">
+                AND o.amount &gt;= #{minAmount}
+            </if>
+        </where>
+        GROUP BY u.id, u.name
+        ORDER BY totalAmount DESC
+    </select>
+
+</mapper>
