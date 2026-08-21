@@ -10,6 +10,7 @@ import com.example.springmybatisplus.mapper.UserMapper;
 import com.example.springmybatisplus.mapper.UserOrderMapper;
 import com.example.springmybatisplus.mapper.AccountMapper;
 import com.example.springmybatisplus.service.AccountService;
+import com.example.springmybatisplus.service.AopDemoService;
 import org.springframework.boot.CommandLineRunner;
 import org.springframework.stereotype.Component;
 
@@ -24,14 +25,17 @@ public class DemoRunner implements CommandLineRunner {
     private final UserOrderMapper userOrderMapper;
     private final AccountService accountService;
     private final AccountMapper accountMapper;
+    private final AopDemoService aopDemoService;
 
     // 构造器注入（Spring 推荐写法，等价 @Autowired）
     public DemoRunner(UserMapper userMapper, UserOrderMapper userOrderMapper,
-                      AccountService accountService, AccountMapper accountMapper) {
+                      AccountService accountService, AccountMapper accountMapper,
+                      AopDemoService aopDemoService) {
         this.userMapper = userMapper;
         this.userOrderMapper = userOrderMapper;
         this.accountService = accountService;
         this.accountMapper = accountMapper;
+        this.aopDemoService = aopDemoService;
     }
 
     @Override
@@ -109,6 +113,11 @@ public class DemoRunner implements CommandLineRunner {
             System.out.println("B. 捕获异常(预期): " + e.getMessage());
             System.out.println("B. 回滚后数据(张三仍是700，没被扣): " + accountMapper.selectList(null));
         }
+
+        System.out.println("\n========== 十、AOP 切面演示（LogAspect 自动生效） ==========");
+        aopDemoService.doWork("打印日志任务");
+        int sum = aopDemoService.add(3, 5);
+        System.out.println("AopDemoService.add(3,5) = " + sum + "（注意上面两次调用都被切面打印了 Before/After）");
 
         System.out.println("\n========== 演示完毕 ==========\n");
     }
