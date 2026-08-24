@@ -2,9 +2,9 @@ package com.example.springmybatisplus.controller;
 
 import com.example.springmybatisplus.common.PageResult;
 import com.example.springmybatisplus.common.Result;
+import com.example.springmybatisplus.dto.UserSaveDTO;
 import com.example.springmybatisplus.entity.User;
 import com.example.springmybatisplus.service.UserBizService;
-import com.example.springmybatisplus.vo.UserSaveDTO;
 import com.example.springmybatisplus.vo.UserVO;
 import jakarta.annotation.Resource;
 import org.springframework.web.bind.annotation.*;
@@ -12,13 +12,14 @@ import org.springframework.web.bind.annotation.*;
 /**
  * 规范写法示例 Controller（与原有 UserController 示例共存，互不干扰）。
  * 特点：
- *   1) 只调 Service（UserBizService），不直接碰 Mapper
- *   2) 入参用 DTO、出参用 VO、落库用 Entity（三层分离）
- *   3) 统一返回 Result，分页用 PageResult
+ * 1) 只调 Service（UserBizService），不直接碰 Mapper
+ * 2) 入参用 DTO、出参用 VO、落库用 Entity（三层分离）
+ * 3) 统一返回 Result，分页用 PageResult
  *
  * 访问示例：
- *   GET  http://localhost:8080/api/users/page?current=1&size=10
- *   POST http://localhost:8080/api/users         body: {"name":"李四","age":20,"email":"a@b.com"}
+ * GET http://localhost:8080/api/users/page?current=1&size=10
+ * POST http://localhost:8080/api/users body:
+ * {"name":"李四","age":20,"email":"a@b.com"}
  */
 @RestController
 @RequestMapping("/api/users")
