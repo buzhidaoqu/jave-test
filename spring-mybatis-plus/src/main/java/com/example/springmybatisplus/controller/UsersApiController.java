@@ -7,14 +7,14 @@ import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.bind.annotation.RestController;
 
+import jakarta.annotation.Resource;
+import jakarta.validation.Valid;
+
 import com.example.springmybatisplus.common.PagesResult;
 import com.example.springmybatisplus.common.Results;
-import com.example.springmybatisplus.entity.Users;
 import com.example.springmybatisplus.service.UsersBizService;
 import com.example.springmybatisplus.dto.UsersSaveDTO;
 import com.example.springmybatisplus.vo.UsersVO;
-
-import jakarta.annotation.Resource;
 
 @RestController
 @RequestMapping("/users")
@@ -36,7 +36,7 @@ public class UsersApiController {
     // 添加用户，用户入参控制为 UsersSaveDTO 类型
 
     @PostMapping("/add")
-    public Results<UsersVO> addUser(@RequestBody UsersSaveDTO users) {
+    public Results<UsersVO> addUser(@Valid @RequestBody UsersSaveDTO users) {
         UsersVO vo = usersBizService.addUser(users);
 
         return Results.success(vo);
