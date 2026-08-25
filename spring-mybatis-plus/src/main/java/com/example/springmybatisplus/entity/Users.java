@@ -1,8 +1,11 @@
 package com.example.springmybatisplus.entity;
 
+import java.time.LocalDateTime;
+
 import com.baomidou.mybatisplus.annotation.IdType;
 import com.baomidou.mybatisplus.annotation.TableId;
 import com.baomidou.mybatisplus.annotation.TableName;
+import com.fasterxml.jackson.annotation.JsonFormat;
 
 @TableName("user")
 public class Users {
@@ -12,6 +15,10 @@ public class Users {
     private Integer age;
     private String email;
     private String status;
+
+    // 时间字段：序列化给前端时格式化成可读字符串，否则默认是数组/ISO 串前端看不懂
+    @JsonFormat(pattern = "yyyy-MM-dd HH:mm:ss", timezone = "GMT+8")
+    private LocalDateTime createTime;
 
     public Integer getId() {
         return id;
@@ -51,5 +58,13 @@ public class Users {
 
     public void setStatus(String status) {
         this.status = status;
+    }
+
+    public LocalDateTime getCreateTime() {
+        return createTime;
+    }
+
+    public void setCreateTime(LocalDateTime createTime) {
+        this.createTime = createTime;
     }
 }

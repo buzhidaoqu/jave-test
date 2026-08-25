@@ -8,6 +8,11 @@ spring:
     password: jz123456
     driver-class-name: com.mysql.cj.jdbc.Driver
 
+  # Jackson 序列化配置（对应文档 13. 接口规范与统一响应.md 第六节）
+  jackson:
+    # 为 null 的字段不序列化，前端拿到更干净（如 data 为 null 时直接不返回该字段）
+    default-property-inclusion: non_null
+
 mybatis-plus:
   # Mapper.xml 的位置（本项目基本用不到，MP 自动生成单表 SQL；复杂 SQL 仍可放这里）
   mapper-locations: classpath:mapper/*.xml
