@@ -19,6 +19,12 @@ public class UsersSaveDTO {
     @Email(message = "邮箱格式不正确")
     private String email;
 
+    // 登录手机号（手机号登录用）
+    private String phone;
+
+    // 登录密码（留空则使用默认密码 123456，仅演示用）
+    private String password;
+
     // 写一个name,age,email的getter和setter方法
     public String getName() {
         return name;
@@ -42,6 +48,22 @@ public class UsersSaveDTO {
 
     public void setEmail(String email) {
         this.email = email;
+    }
+
+    public String getPhone() {
+        return phone;
+    }
+
+    public void setPhone(String phone) {
+        this.phone = phone;
+    }
+
+    public String getPassword() {
+        return password;
+    }
+
+    public void setPassword(String password) {
+        this.password = password;
     }
 
 }

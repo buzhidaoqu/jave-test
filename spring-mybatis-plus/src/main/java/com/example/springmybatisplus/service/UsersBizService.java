@@ -17,4 +17,7 @@ public interface UsersBizService extends IService<Users> {
     // 2.分页查询用户
     PagesResult<UsersVO> pageUsers(long current, long size);
 
+    // 3. 登录校验：手机号 + 密码正确返回用户，否则返回 null
+    Users checkLogin(String phone, String password);
+
 }

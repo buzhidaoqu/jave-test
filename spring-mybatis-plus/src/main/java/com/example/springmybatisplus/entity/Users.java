@@ -17,6 +17,8 @@ public class Users {
     private Integer age;
     private String email;
     private String status;
+    private String phone;    // 登录手机号
+    private String password; // 登录密码（VO 不返回，避免泄密）
 
     // 创建时间：插入时自动填充（配合 MetaObjectHandler）
     @TableField(fill = FieldFill.INSERT)
@@ -66,6 +68,22 @@ public class Users {
 
     public void setStatus(String status) {
         this.status = status;
+    }
+
+    public String getPhone() {
+        return phone;
+    }
+
+    public void setPhone(String phone) {
+        this.phone = phone;
+    }
+
+    public String getPassword() {
+        return password;
+    }
+
+    public void setPassword(String password) {
+        this.password = password;
     }
 
     public LocalDateTime getCreateTime() {
