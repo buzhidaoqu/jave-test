@@ -23,7 +23,11 @@ public class WebMvcConfig implements WebMvcConfigurer {
         registry.addInterceptor(jwtInterceptor)
                 .addPathPatterns("/api/**")                 // 拦截所有 api 请求
                 .excludePathPatterns("/api/login")           // ✅ 放行登录接口
-                .excludePathPatterns("/api/file/**");        // ✅ 放行文件上传（演示用，免 Token）
+                .excludePathPatterns("/api/file/**")         // ✅ 放行文件上传（演示用，免 Token）
+                .excludePathPatterns("/v3/api-docs/**")      // ✅ 放行 Swagger/OpenAPI 文档 JSON
+                .excludePathPatterns("/doc.html")            // ✅ 放行 Knife4j 文档页面
+                .excludePathPatterns("/webjars/**")          // ✅ 放行 Knife4j 静态资源
+                .excludePathPatterns("/favicon.ico");        // ✅ 避免控制台 401 噪声
     }
 
     /**

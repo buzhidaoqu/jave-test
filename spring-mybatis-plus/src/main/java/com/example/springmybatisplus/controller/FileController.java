@@ -2,6 +2,8 @@ package com.example.springmybatisplus.controller;
 
 import com.example.springmybatisplus.common.ResultCode;
 import com.example.springmybatisplus.common.Results;
+import io.swagger.v3.oas.annotations.Operation;
+import io.swagger.v3.oas.annotations.tags.Tag;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RequestParam;
@@ -18,6 +20,7 @@ import java.util.Map;
  * 对应文档 16. 文件上传.md 第一节。
  * 生产环境应改用阿里云 OSS（见文档第二节）。
  */
+@Tag(name = "文件上传-本地", description = "本地上传，存 /tmp/uploads，学习用")
 @RestController
 @RequestMapping("/api/file")
 public class FileController {
@@ -29,6 +32,7 @@ public class FileController {
      * upload：接收前端上传的文件，存到本地，返回可访问的 URL。
      * 路径 POST /api/file/upload，入参名 "file" 要和前端 FormData 的 key 对应。
      */
+    @Operation(summary = "本地上传文件", description = "MultipartFile 形式上传，返回 /files/xxx 本地访问 URL")
     @PostMapping("/upload")
     public Results<Map<String, String>> upload(@RequestParam("file") MultipartFile file) {
         // 1. 空文件校验：没选文件就提交，file 为空 → 直接报错返回

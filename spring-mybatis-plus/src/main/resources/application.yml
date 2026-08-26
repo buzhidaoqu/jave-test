@@ -45,3 +45,11 @@ aliyun:
     access-key-secret: ${OSS_KEY_SECRET}
     bucket: jizhe-test-upload
     dir: plj/
+
+# Knife4j 接口文档（对应文档 17. 接口文档 Knife4j.md）
+# 必须显式开启，否则访问 /doc.html 报 "No static resource doc.html"
+knife4j:
+  enable: true
+  # 生产可关闭 basic 认证；学习阶段留默认即可
+  setting:
+    enable-version: true

@@ -15,12 +15,15 @@ import com.example.springmybatisplus.dto.LoginDTO;
 import com.example.springmybatisplus.entity.Users;
 import com.example.springmybatisplus.service.UsersBizService;
 
+import io.swagger.v3.oas.annotations.Operation;
+import io.swagger.v3.oas.annotations.tags.Tag;
 import jakarta.annotation.Resource;
 
 /**
  * 登录接口：POST /api/login 校验手机号 + 密码，成功返回 Token。
  * 对应文档 15. 登录态 JWT.md 第五节。
  */
+@Tag(name = "登录认证", description = "手机号+密码登录，返回 JWT")
 @RestController
 @RequestMapping("/api")
 public class LoginController {
@@ -31,6 +34,7 @@ public class LoginController {
     @Resource
     private JwtUtil jwtUtil;
 
+    @Operation(summary = "用户登录", description = "手机号 + 密码登录，成功返回 JWT token")
     @PostMapping("/login")
     public Results<Map<String, Object>> login(@RequestBody LoginDTO dto) {
         // 1. 查库校验手机号 + 密码（学习阶段明文比对；生产必须 BCrypt matches）
