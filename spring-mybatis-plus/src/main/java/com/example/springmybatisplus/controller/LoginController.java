@@ -47,7 +47,7 @@ public class LoginController {
         Map<String, Object> data = new HashMap<>();
         data.put("token", token);
         data.put("phone", user.getPhone());
-        data.put("username", user.getName() + "111");
+        data.put("username", user.getName() + "222");
         return Results.success(data);
     }
 }
