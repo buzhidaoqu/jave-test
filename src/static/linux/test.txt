@@ -1,0 +1,40 @@
+// Source code is decompiled from a .class file using FernFlower decompiler (from Intellij IDEA).
+package com.example.mybatis;
+
+public class OrderItem {
+   private Integer id;
+   private String productNames;
+   private Integer quantity;
+
+   public OrderItem() {
+   }
+
+   public Integer getId() {
+      return this.id;
+   }
+
+   public void setId(Integer id) {
+      this.id = id;
+   }
+
+   public String getProductName() {
+      return this.productName;
+   }
+
+   public void setProductName(String productName) {
+      this.productName = productName;
+   }
+
+   public Integer getQuantity() {
+      return this.quantity;
+   }
+
+   public void setQuantity(Integer quantity) {
+      this.quantity = quantity;
+   }
+
+   public String toString() {
+      String var10000 = String.valueOf(this.id);
+      return "OrderItem{id=" + var10000 + ", productName='" + this.productName + "', quantity=" + String.valueOf(this.quantity) + "}";
+   }
+}

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Logback 日志配置（Spring Boot 自动读取 logback-spring.xml）
+  效果：
+    1. 控制台彩色输出（开发时看）
+    2. 文件输出到 ./logs/app.log，并自动滚动切分：
+       - 按天归档（app.log.2026-08-27）
+       - 单个文件超过 10MB 切分
+       - 保留最近 30 天 / 最多 1GB
+  对应文档：服务器与部署/1. Linux 基础命令.md 的 tail -f app.log 排错
+-->
+<configuration>
+    <!-- 从 application.yml 读取日志级别（可选） -->
+    <springProperty scope="context" name="LOG_LEVEL" source="logging.level.com.example.springmybatisplus" defaultValue="INFO"/>
+    <property name="LOG_PATH" value="./logs"/>
+    <property name="LOG_FILE" value="${LOG_PATH}/app.log"/>
+    <property name="PATTERN"
+              value="%d{yyyy-MM-dd HH:mm:ss.SSS} [%thread] %-5level %logger{36} - %msg%n"/>
+
+    <!-- 1. 控制台 -->
+    <appender name="CONSOLE" class="ch.qos.logback.core.ConsoleAppender">
+        <encoder>
+            <pattern>${PATTERN}</pattern>
+            <charset>UTF-8</charset>
+        </encoder>
+    </appender>
+
+    <!-- 2. 文件（滚动：按时间 + 大小） -->
+    <appender name="FILE" class="ch.qos.logback.core.rolling.RollingFileAppender">
+        <file>${LOG_FILE}</file>
+        <encoder>
+            <pattern>${PATTERN}</pattern>
+            <charset>UTF-8</charset>
+        </encoder>
+        <rollingPolicy class="ch.qos.logback.core.rolling.SizeAndTimeBasedRollingPolicy">
+            <!-- 每天一个归档，超过 10MB 再切分 -->
+            <fileNamePattern>${LOG_PATH}/app.log.%d{yyyy-MM-dd}.%i.gz</fileNamePattern>
+            <maxFileSize>10MB</maxFileSize>
+            <maxHistory>30</maxHistory>          <!-- 保留 30 天 -->
+            <totalSizeCap>1GB</totalSizeCap>      <!-- 总大小上限 -->
+        </rollingPolicy>
+    </appender>
+
+    <!-- 根日志：INFO 及以上，同时输出控制台 + 文件 -->
+    <root level="INFO">
+        <appender-ref ref="CONSOLE"/>
+        <appender-ref ref="FILE"/>
+    </root>
+</configuration>

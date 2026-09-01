@@ -2,6 +2,8 @@ package com.example.springmybatisplus.common;
 
 import org.springframework.validation.FieldError;
 import org.springframework.web.bind.MethodArgumentNotValidException;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 import org.springframework.web.bind.annotation.ExceptionHandler;
 import org.springframework.web.bind.annotation.RestControllerAdvice;
 
@@ -27,9 +29,18 @@ public class GlobalExceptionHandler {
         return Results.fail(ResultCode.PARAM_ERROR, e.getMessage());
     }
 
+    private static final Logger log = LoggerFactory.getLogger(GlobalExceptionHandler.class);
+
     // 兜底：其余所有异常
     @ExceptionHandler(Exception.class)
     public Results<Void> handleAll(Exception e) {
-        return Results.fail(ResultCode.ERROR, "系统错误：" + e.getMessage());
+        // 打印完整堆栈，方便定位（之前 e.getMessage() 为 null 时前端只看到 "系统错误：null"）
+        log.error("未捕获异常：", e);
+        // 兜底信息：getMessage() 为 null 时给可读原因，避免前端拿到 null
+        String msg = e.getMessage();
+        if (msg == null || msg.isBlank()) {
+            msg = e.getClass().getSimpleName();
+        }
+        return Results.fail(ResultCode.ERROR, "系统错误：" + msg);
     }
 }

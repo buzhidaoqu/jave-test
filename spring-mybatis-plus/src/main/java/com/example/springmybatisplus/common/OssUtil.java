@@ -3,6 +3,8 @@ package com.example.springmybatisplus.common;
 import com.aliyun.oss.OSS;
 import com.aliyun.oss.OSSClientBuilder;
 import com.aliyun.oss.model.PutObjectRequest;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.stereotype.Component;
 import org.springframework.web.multipart.MultipartFile;
@@ -16,6 +18,8 @@ import java.util.UUID;
  */
 @Component
 public class OssUtil {
+
+    private static final Logger log = LoggerFactory.getLogger(OssUtil.class);
 
     // 以下字段都从 application.yml 的 aliyun.oss.* 注入（密钥走环境变量，不硬编码）
     @Value("${aliyun.oss.endpoint}")       private String endpoint;        // OSS 地域节点，如 oss-cn-hangzhou.aliyuncs.com
@@ -37,11 +41,13 @@ public class OssUtil {
         }
         // 2. 生成唯一文件名：UUID + 原扩展名（防重名 + 保留后缀，浏览器能正确识别）
         String name = UUID.randomUUID() + suffix;
+        log.info("OSS 上传准备：bucket={}，key={}{}，原始名={}", bucket, dir, name, original);
         // 3. 用密钥创建 OSS 客户端连接
         OSS oss = new OSSClientBuilder().build(endpoint, accessKeyId, accessKeySecret);
         try {
             // 4. 把文件输入流直接推到 OSS（bucket + 目录 + 文件名），不先存本地
             oss.putObject(new PutObjectRequest(bucket, dir + name, file.getInputStream()));
+            log.info("OSS 推送完成：{}{}", dir, name);
         } finally {
             // 5. 用完关闭客户端，释放连接（放 finally 确保异常也关）
             oss.shutdown();

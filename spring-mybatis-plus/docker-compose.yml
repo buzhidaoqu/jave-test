@@ -1,0 +1,32 @@
+version: "3.8"
+
+services:
+  # ① 你的 Spring Boot 应用
+  app:
+    build: .                     # 用当前目录 Dockerfile 构建
+    ports:
+      - "9000:9000"              # 本机9000 -> 容器9000
+    depends_on:
+      - mysql                    # 等 mysql 起来再起（注意：只等启动，不等"库就绪"）
+    environment:
+      - SPRING_PROFILES_ACTIVE=docker     # 用 application-docker.yml（url 主机是 mysql）
+      # OSS 密钥用环境变量注入（同 systemd 的 Environment，compose 里写在这里）
+      # ⚠️ 安全：不要提交真实密钥到仓库。本地跑前替换下面，或去掉这两行改用宿主机环境变量
+      - OSS_KEY_ID=你的真实AccessKeyId
+      - OSS_KEY_SECRET=你的真实AccessKeySecret
+
+  # ② MySQL
+  mysql:
+    image: mysql:8.0
+    environment:
+      - MYSQL_ROOT_PASSWORD=jz123456   # root 用户密码
+      - MYSQL_DATABASE=jizhe           # 启动时自动建 jizhe 库
+      - MYSQL_USER=deploy              # 自动建 deploy 用户（'deploy'@'%'）
+      - MYSQL_PASSWORD=jz123456        # deploy 的密码（和 application-docker.yml 对齐）
+    ports:
+      - "3306:3306"
+    volumes:
+      - mysql-data:/var/lib/mysql   # 数据持久化，删容器不丢
+
+volumes:
+  mysql-data:
