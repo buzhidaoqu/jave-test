@@ -10,10 +10,9 @@ services:
       - mysql                    # 等 mysql 起来再起（注意：只等启动，不等"库就绪"）
     environment:
       - SPRING_PROFILES_ACTIVE=docker     # 用 application-docker.yml（url 主机是 mysql）
-      # OSS 密钥用环境变量注入（同 systemd 的 Environment，compose 里写在这里）
-      # ⚠️ 安全：不要提交真实密钥到仓库。本地跑前替换下面，或去掉这两行改用宿主机环境变量
-      - OSS_KEY_ID=你的真实AccessKeyId
-      - OSS_KEY_SECRET=你的真实AccessKeySecret
+      # OSS 密钥从 .env 读取（compose 自动加载同目录的 .env 做变量替换；.env 已被 gitignore，不进仓库）
+      - OSS_KEY_ID=${OSS_KEY_ID}
+      - OSS_KEY_SECRET=${OSS_KEY_SECRET}
 
   # ② MySQL
   mysql:
